@@ -1,14 +1,14 @@
-**Fecha:** [Fecha de la reunión]  
-**Hora:** [Hora de inicio y fin]  
-**Lugar:** [Lugar físico o virtual]  
+**Fecha:** [09/10/2024]  
+**Hora:** [08:00 - 10:00 PM]  
+**Lugar:** [VIRTUAL ZOOM]  
 **Asistentes:**  
-- [Nombre 1 - Rol]  
-- [Nombre 2 - Rol]  
-- [Nombre 3 - Rol]  
-- [Nombre 4 - Rol]
+- [Ana Maria Solano]  
+- [Julian Carvajal]  
+- [Juan Esteban Herrera]  
+- [Víctor Duarte]
 
 ## 1. Objetivo de la Reunión
-Revisar los avances de la primera semana de desarrollo del proyecto VINILOS, evaluando el progreso en el repositorio, backlog, diseño UX/UI y la retrospectiva del equipo.
+Revisar los avances de la primera semana de desarrollo del proyecto VINILOS, creando el repositorio, backlog, diseño UX/UI y la retrospectiva del equipo.
 
 ## 2. Temas Tratados
 
