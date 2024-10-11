@@ -29,6 +29,9 @@ Revisar los avances de la primera semana de desarrollo del proyecto VINILOS, cre
 - Se destacaron la paleta de colores, tipografía, y disposición de elementos visuales.
 - Se acordaron ajustes en la navegación, con plazos de revisión y entrega de dos días para los siguientes cambios.
 
+
+
+
 ![image](https://github.com/user-attachments/assets/63ae2a3e-100a-4d51-9e70-ccfb654b4825)
 
 
@@ -41,6 +44,7 @@ Revisar los avances de la primera semana de desarrollo del proyecto VINILOS, cre
   - Mejorar la documentación técnica del proyecto.
   - Aclarar la planificación y asignación de tareas en sprints futuros.
   - Ejecución del planning poker para estimar el esfuerzo requerido.
+![image](https://github.com/user-attachments/assets/e5611b33-98ad-49be-949f-95609ee80dd1)
 ![image](https://github.com/user-attachments/assets/f91ac48c-f93f-4f56-95b5-d46c854bff79)
 
 
