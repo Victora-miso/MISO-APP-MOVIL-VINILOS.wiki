@@ -20,3 +20,14 @@
 |Iteración 1|          |
 |Iteración 2|          |
 |Iteración 3|          |
+
+
+## Acta de Reunion
+
+
+|Reunión | Link     |
+|-----------|----------|
+|Semana 1 | |
+|Semana 2|          |
+|Semana 3|          |
+|Semana 4|          |
