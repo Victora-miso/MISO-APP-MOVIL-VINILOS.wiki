@@ -15,7 +15,7 @@ Retrospectiva: Se llevó a cabo la primera retrospectiva del equipo, donde se id
 | Item | Link |
 |-----------|----------|
 | Repositorio        | |
-| Backlog/Planeación | |
+| Backlog/Planeación |[JIRA](https://procesos-desarrollo-agil.atlassian.net/jira/software/c/projects/VIN/boards/4?atlOrigin=eyJpIjoiYTMyMTM0YzQ0ZTk2NDc5ZDk2NDA3NTA1YWMxMjEyYmUiLCJwIjoiaiJ9) |
 | Dieño UX/UI        |[FIGMA](https://www.figma.com/design/GxJe58cADmxigWnzps2UKA/Ing-Software-Para-Apps-M%C3%B3viles?node-id=0-1&t=ppiA3FSjrCyKXIQ2-1) |
 
 
