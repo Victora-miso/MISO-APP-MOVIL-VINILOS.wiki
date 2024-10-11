@@ -1,1 +1,20 @@
-Welcome to the MISO-APP-MOVIL-VINILOS wiki!
+## Equipo de Trabajo
+
+
+| Apellidos | Nombres  | Email Uniandes          | Usuario GitHub |
+|-----------|----------|-------------------------|----------------|
+| Solano    | Ana María | a.solanop@uniandes.edu.co |Aira161|
+| Herrera Polania    | Juan Esteban    | je.herrerap@uniandes.edu.co | JuanHerreraP|
+| Carvajal    |Julian    | e.carvajald@uniandes.edu.co |juliCarvajalUa|
+| Duarte Quintero  | Víctor Alfonso| v.duarteq@uniandes.edu.co| Victora-miso| 
+
+
+## Entregables Proyecto ISM
+
+
+|Entregable | Link     |
+|-----------|----------|
+| Inception |          |
+|Iteración 1|          |
+|Iteración 2|          |
+|Iteración 3|          |
