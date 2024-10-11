@@ -40,6 +40,9 @@ Revisar los avances de la primera semana de desarrollo del proyecto VINILOS, cre
   - Optimización de los tiempos de entrega para las revisiones de diseño.
   - Mejorar la documentación técnica del proyecto.
   - Aclarar la planificación y asignación de tareas en sprints futuros.
+  - Ejecución del planning poker para estimar el esfuerzo requerido.
+![image](https://github.com/user-attachments/assets/f91ac48c-f93f-4f56-95b5-d46c854bff79)
+
 
 ## 3. Conclusiones y Acuerdos
 - Mejorar la coordinación entre equipos para reducir los tiempos de revisión de diseño.
@@ -55,12 +58,7 @@ Revisar los avances de la primera semana de desarrollo del proyecto VINILOS, cre
 
 ---
 
-## Evidencias
-![image](https://github.com/user-attachments/assets/ab69d869-a729-4bc8-881f-c901eff19129)
 
-
-## Planning poker
-![image](https://github.com/user-attachments/assets/dee61717-1f15-4745-8611-d409866f8633)
 
 
 
