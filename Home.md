@@ -16,7 +16,7 @@
 
 |Entregable | Link     |
 |-----------|----------|
-| Inception |          |
+| Inception | [Inception](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Inception)       |
 |Iteración 1|          |
 |Iteración 2|          |
 |Iteración 3|          |
