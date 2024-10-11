@@ -21,6 +21,8 @@ Revisar los avances de la primera semana de desarrollo del proyecto VINILOS, cre
 - El backlog del proyecto fue estructurado y organizado en Jira.
 - Se identificaron las primeras historias de usuario, enfocadas en el registro de usuarios, exploración de vinilos y gestión de la colección personal.
 - Las historias de usuario fueron priorizadas para el MVP inicial.
+![image](https://github.com/user-attachments/assets/852d5899-f810-4be5-bb47-42ce5e91d0eb)
+
 
 ### 2.3 Diseño UX/UI
 - Se presentaron prototipos de baja y alta fidelidad para las primeras pantallas de la app.
