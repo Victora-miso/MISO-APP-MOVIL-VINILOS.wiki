@@ -44,6 +44,8 @@ Revisar los avances de la primera semana de desarrollo del proyecto VINILOS, cre
   - Mejorar la documentación técnica del proyecto.
   - Aclarar la planificación y asignación de tareas en sprints futuros.
   - Ejecución del planning poker para estimar el esfuerzo requerido.
+
+- **Evidencias:**
 ![image](https://github.com/user-attachments/assets/e5611b33-98ad-49be-949f-95609ee80dd1)
 ![image](https://github.com/user-attachments/assets/f91ac48c-f93f-4f56-95b5-d46c854bff79)
 
