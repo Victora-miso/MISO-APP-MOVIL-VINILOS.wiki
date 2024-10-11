@@ -9,5 +9,5 @@ Diseño UX/UI: El equipo de diseño presentó los primeros prototipos de las pan
 Retrospectiva: Se llevó a cabo la primera retrospectiva del equipo, donde se identificaron los aspectos positivos y áreas de mejora. Los aspectos positivos incluyeron la buena comunicación entre los desarrolladores y diseñadores, mientras que las áreas de mejora se centraron en ajustar los tiempos de entrega para las revisiones de diseño y en fortalecer la documentación técnica.
 
 
-[Home]()
+[Home](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki)
 
