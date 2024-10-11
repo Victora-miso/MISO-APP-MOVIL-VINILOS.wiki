@@ -50,8 +50,5 @@ Revisar los avances de la primera semana de desarrollo del proyecto VINILOS, eva
 
 ---
 
-**Firmas:**
 
-- [Nombre del responsable]  
-- [Nombres de los asistentes]
 
