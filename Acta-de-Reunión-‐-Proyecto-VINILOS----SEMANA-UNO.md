@@ -51,6 +51,9 @@ Revisar los avances de la primera semana de desarrollo del proyecto VINILOS, eva
 ---
 ![image](https://github.com/user-attachments/assets/ab69d869-a729-4bc8-881f-c901eff19129)
 
+![image](https://github.com/user-attachments/assets/dee61717-1f15-4745-8611-d409866f8633)
+
+
 
 
 
