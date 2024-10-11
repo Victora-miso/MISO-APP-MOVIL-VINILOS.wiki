@@ -22,7 +22,7 @@
 |Iteración 3|          |
 
 
-## Acta de Reunion
+## Acta de Reunión
 
 
 |Reunión | Link     |
