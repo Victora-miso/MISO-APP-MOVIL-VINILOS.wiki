@@ -2,10 +2,10 @@
 **Hora:** [08:00 - 10:00 PM]  
 **Lugar:** [VIRTUAL ZOOM]  
 **Asistentes:**  
-- [Ana Maria Solano]  
-- [Julian Carvajal]  
-- [Juan Esteban Herrera]  
-- [Víctor Duarte]
+-  Ana Maria Solano 
+-  Julian Carvajal 
+-  Juan Esteban Herrera
+-  Víctor Duarte
 
 ## 1. Objetivo de la Reunión
 Revisar los avances de la primera semana de desarrollo del proyecto VINILOS, creando el repositorio, backlog, diseño UX/UI y la retrospectiva del equipo.
