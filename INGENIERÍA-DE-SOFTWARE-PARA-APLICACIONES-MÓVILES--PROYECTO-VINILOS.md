@@ -1,5 +1,5 @@
-# Proyecto VINILOS
-## Integrantes 
+
+## Equipo de Trabajo
 
 
 | Apellidos | Nombres  | Email Uniandes          | Usuario GitHub |
