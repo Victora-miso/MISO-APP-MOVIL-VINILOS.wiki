@@ -12,11 +12,11 @@ Retrospectiva: Se llevó a cabo la primera retrospectiva del equipo, donde se id
 ## Inception
 
 
-| Item |  |
+| Item | Link |
 |-----------|----------|
-| Repositorio|        |
-| Backlog/Planeación    | |
-| Dieño UX/UI   | |
+| Repositorio        | |
+| Backlog/Planeación | |
+| Dieño UX/UI        | |
 
 
 [Home](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki)
