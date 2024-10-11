@@ -49,6 +49,8 @@ Revisar los avances de la primera semana de desarrollo del proyecto VINILOS, eva
 **Fecha de la próxima reunión:** [Fecha próxima reunión]
 
 ---
+![image](https://github.com/user-attachments/assets/ab69d869-a729-4bc8-881f-c901eff19129)
+
 
 
 
