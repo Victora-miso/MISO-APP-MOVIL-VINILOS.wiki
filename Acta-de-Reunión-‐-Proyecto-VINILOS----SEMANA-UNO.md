@@ -1,5 +1,3 @@
-# Acta de Reunión - Proyecto VINILOS
-
 **Fecha:** [Fecha de la reunión]  
 **Hora:** [Hora de inicio y fin]  
 **Lugar:** [Lugar físico o virtual]  
