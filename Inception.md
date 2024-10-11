@@ -16,7 +16,7 @@ Retrospectiva: Se llevó a cabo la primera retrospectiva del equipo, donde se id
 |-----------|----------|
 | Repositorio        | |
 | Backlog/Planeación | |
-| Dieño UX/UI        | |
+| Dieño UX/UI        |[FIGMA](https://www.figma.com/design/GxJe58cADmxigWnzps2UKA/Ing-Software-Para-Apps-M%C3%B3viles?node-id=0-1&t=ppiA3FSjrCyKXIQ2-1) |
 
 
 [Home](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki)
