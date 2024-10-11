@@ -29,6 +29,9 @@ Revisar los avances de la primera semana de desarrollo del proyecto VINILOS, cre
 - Se destacaron la paleta de colores, tipografía, y disposición de elementos visuales.
 - Se acordaron ajustes en la navegación, con plazos de revisión y entrega de dos días para los siguientes cambios.
 
+![image](https://github.com/user-attachments/assets/63ae2a3e-100a-4d51-9e70-ccfb654b4825)
+
+
 ### 2.4 Retrospectiva
 - **Aspectos positivos:**
   - Buena comunicación entre desarrolladores y diseñadores.
