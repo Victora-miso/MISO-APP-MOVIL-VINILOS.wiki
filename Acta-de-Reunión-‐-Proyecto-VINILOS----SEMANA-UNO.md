@@ -65,7 +65,7 @@ Revisar los avances de la primera semana de desarrollo del proyecto VINILOS, cre
 
 ---
 
-
+[Home](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki)
 
 
 
