@@ -27,7 +27,7 @@
 
 |Reunión | Link     |
 |-----------|----------|
-|Semana 1 | |
+|Semana 1 |[Acta](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Acta-de-Reuni%C3%B3n-%E2%80%90-Proyecto-VINILOS----SEMANA-UNO) |
 |Semana 2|          |
 |Semana 3|          |
 |Semana 4|          |
