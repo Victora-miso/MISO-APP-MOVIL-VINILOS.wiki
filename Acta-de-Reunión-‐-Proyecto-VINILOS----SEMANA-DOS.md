@@ -53,6 +53,8 @@ Revisar los avances de la primera y segunda semana de desarrollo del proyecto VI
 - Mejorar la coordinación entre equipos para reducir los tiempos de revisión de diseño.
 - Asignar tareas para fortalecer la documentación técnica y realizar un seguimiento más detallado en Jira.
 - Reunión de revisión semanal programada cada martes a la misma hora para evaluar avances.
+- Creación del Canvas en el tablero de issues en Github.
+- Creación de Milestones.
 
 ## 4. Próximos Pasos
 - Integrar las primeras pantallas de UX/UI al código base.
