@@ -1,5 +1,5 @@
 **Fecha:** [16/10/2024]  
-**Hora:** [08:00 - 10:00 PM]  
+**Hora:** [08:00 - 09:00 PM]  
 **Lugar:** [VIRTUAL ZOOM]  
 **Asistentes:**  
 -  Ana Maria Solano 
