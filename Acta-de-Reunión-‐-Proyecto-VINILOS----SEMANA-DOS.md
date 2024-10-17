@@ -45,8 +45,6 @@ Revisar los avances de la primera semana de desarrollo del proyecto VINILOS, cre
   - Aclarar la planificación y asignación de tareas en sprints futuros.
   - Ejecución del planning poker para estimar el esfuerzo requerido.
 
-- **Plannig Poker:**
-![image](https://github.com/user-attachments/assets/e5611b33-98ad-49be-949f-95609ee80dd1)
 - **Reunión:**
 
 ![IMAGEN](https://github.com/user-attachments/assets/5e22e3df-8352-44c3-b459-1af47a808d78)
