@@ -30,9 +30,8 @@ Revisar los avances de la primera semana de desarrollo del proyecto VINILOS, cre
 - Se acordaron ajustes en la navegación, con plazos de revisión y entrega de dos días para los siguientes cambios.
 
 
+![image](https://github.com/user-attachments/assets/9861ab08-6a1e-4c1d-a580-916b3b3c1faa)
 
-
-![image](https://github.com/user-attachments/assets/63ae2a3e-100a-4d51-9e70-ccfb654b4825)
 
 
 ### 2.4 Retrospectiva
