@@ -8,7 +8,7 @@
 -  Víctor Duarte
 
 ## 1. Objetivo de la Reunión
-Revisar los avances de la primera semana de desarrollo del proyecto VINILOS, creando el repositorio, backlog, diseño UX/UI y la retrospectiva del equipo.
+Revisar los avances de la primera y segunda semana de desarrollo del proyecto VINILOS, creando el canvas, backlog, terminando el diseño UX/UI y la retrospectiva del equipo.
 
 ## 2. Temas Tratados
 
