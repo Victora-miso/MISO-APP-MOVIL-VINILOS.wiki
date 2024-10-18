@@ -1,0 +1,1 @@
+Espacio para la documentación del sprint 1
