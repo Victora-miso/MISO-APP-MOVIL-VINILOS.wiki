@@ -1,6 +1,6 @@
 **Fecha:** [14/10/2024 - 18/10/2024]  
 **Hora:** [08:00 - 09:00 PM]  
-**Lugar:** [VIRTUAL ZOOM]  
+**Lugar:** [VIRTUAL ZOOM - TEAMS]  
 **Asistentes:**  
 -  Ana Maria Solano 
 -  Julian Carvajal 
