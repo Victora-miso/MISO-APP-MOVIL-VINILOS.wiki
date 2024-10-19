@@ -45,8 +45,9 @@ Revisar los avances de la primera y segunda semana de desarrollo del proyecto VI
   - Ejecución del planning poker para estimar el esfuerzo requerido.
 
 - **Reunión:**
-
+Reunión realizada el lunes
 ![IMAGEN](https://github.com/user-attachments/assets/5e22e3df-8352-44c3-b459-1af47a808d78)
+Reunión realizada el viernes
 ![image](https://github.com/user-attachments/assets/014c96aa-a0f4-4cde-98a9-7dd249ddc16b)
 
 
