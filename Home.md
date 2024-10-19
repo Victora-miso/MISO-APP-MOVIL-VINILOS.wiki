@@ -24,7 +24,7 @@
 
 ## Acta de Reunión
 
-Se realizarán reuniones semanales todos los lunes a las 8:00 p.m. a 9:00 p.m Durante estas sesiones, revisaremos el progreso de los proyectos en curso, resolveremos cualquier obstáculo y planificaremos las tareas para la semana siguiente.
+Se realizarán reuniones semanales todos los lunes a las 8:00 p.m. a 9:00 p.m Durante estas sesiones, revisaremos el progreso del proyecto, resolveremos cualquier obstáculo y planificaremos las tareas de la semana.
 
 |Reunión | Link     |
 |-----------|----------|
