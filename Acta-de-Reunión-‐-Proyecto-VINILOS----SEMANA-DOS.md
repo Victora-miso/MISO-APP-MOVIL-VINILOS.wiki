@@ -63,7 +63,7 @@ Revisar los avances de la primera y segunda semana de desarrollo del proyecto VI
 - Continuar el desarrollo de las funcionalidades clave del backlog.
 - Revisar la planificación del sprint actual y realizar ajustes si es necesario.
 
-**Fecha de la próxima reunión:** [18/10/2024]
+**Fecha de la próxima reunión:** [21/10/2024]
 
 ---
 
