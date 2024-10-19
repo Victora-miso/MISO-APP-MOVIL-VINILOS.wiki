@@ -1,4 +1,4 @@
-**Fecha:** [09/10/2024]  
+**Fecha:** [07/10/2024]  
 **Hora:** [08:00 - 10:00 PM]  
 **Lugar:** [VIRTUAL ZOOM]  
 **Asistentes:**  
@@ -61,7 +61,7 @@ Revisar los avances de la primera semana de desarrollo del proyecto VINILOS, cre
 - Continuar el desarrollo de las funcionalidades clave del backlog.
 - Revisar la planificación del sprint actual y realizar ajustes si es necesario.
 
-**Fecha de la próxima reunión:** [Fecha próxima reunión]
+**Fecha de la próxima reunión:** [14/10/2024]
 
 ---
 
