@@ -54,7 +54,7 @@ Revisar los avances de la primera semana de desarrollo del proyecto VINILOS, cre
 ## 3. Conclusiones y Acuerdos
 - Mejorar la coordinación entre equipos para reducir los tiempos de revisión de diseño.
 - Asignar tareas para fortalecer la documentación técnica y realizar un seguimiento más detallado en Jira.
-- Reunión de revisión semanal programada cada martes a la misma hora para evaluar avances.
+- Reunión de revisión semanal programada cada lunes a la misma hora para evaluar avances.
 
 ## 4. Próximos Pasos
 - Integrar las primeras pantallas de UX/UI al código base.
