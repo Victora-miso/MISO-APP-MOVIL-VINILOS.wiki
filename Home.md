@@ -26,7 +26,7 @@
 
 Se realizarán reuniones semanales todos los lunes a las 8:00 p.m. a 9:00 p.m Durante estas sesiones, revisaremos el progreso del proyecto, resolveremos cualquier obstáculo y planificaremos las tareas de la semana.
 
-###Acuerdos:
+### Acuerdos:
 - Mejorar la coordinación entre el equipo para reducir los tiempos de revisión de diseño.
 - Asignar tareas para fortalecer la documentación técnica y realizar un seguimiento más detallado en Jira.
 - Reunión de revisión semanal programada cada lunes a la misma hora para evaluar avances.
