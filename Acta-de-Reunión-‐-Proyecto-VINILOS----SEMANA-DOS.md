@@ -1,4 +1,4 @@
-**Fecha:** [16/10/2024]  
+**Fecha:** [16/10/2024 - 18/10/2024]  
 **Hora:** [08:00 - 09:00 PM]  
 **Lugar:** [VIRTUAL ZOOM]  
 **Asistentes:**  
