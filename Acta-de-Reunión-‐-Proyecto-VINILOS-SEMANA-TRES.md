@@ -21,7 +21,7 @@ Iniciar el desarrollo de la aplicación móvil "VINILOS" bajo la arquitectura MV
 - Distribuir las historias de usuario entre los miembros del equipo.
 - Asegurarse de que cada miembro tenga un rol claro (frontend, backend, integración, etc.).
 - Las historias de usuario fueron priorizadas para el MVP inicial.
-![image](https://github.com/user-attachments/assets/852d5899-f810-4be5-bb47-42ce5e91d0eb)
+
 
 
 ### 2.3 Revisión de la arquitectura MVVM:
