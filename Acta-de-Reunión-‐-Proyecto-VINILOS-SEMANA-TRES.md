@@ -57,16 +57,16 @@ Lunes
 
 
 ## 3. Conclusiones y Acuerdos
-- Mejorar la coordinación entre equipos para reducir los tiempos de revisión de diseño.
-- Asignar tareas para fortalecer la documentación técnica y realizar un seguimiento más detallado en Jira.
+- Estimar tiempos de desarrollo para cada tarea.
+- Identificar posibles riesgos (técnicos, de tiempos, dependencias).
 - Reunión de revisión semanal programada cada lunes a la misma hora para evaluar avances.
-- Creación del Canvas en el tablero de issues en Github.
-- Creación de Milestones.
+- Planificar acciones preventivas o correctivas.
 
-## 4. Próximos Pasos
-- Integrar las primeras pantallas de UX/UI al código base.
-- Continuar el desarrollo de las funcionalidades clave del backlog.
-- Revisar la planificación del sprint actual y realizar ajustes si es necesario.
+
+## 4. Testing y entrega
+- Definir el proceso de pruebas para las funcionalidades desarrolladas.
+- Asegurar la integración de las funcionalidades en un entorno de pruebas antes de la entrega.
+- Planificación de la entrega de las historias de usuario.
 
 **Fecha de la próxima reunión:** [28/10/2024]
 
