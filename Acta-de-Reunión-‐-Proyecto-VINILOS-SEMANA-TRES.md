@@ -8,7 +8,7 @@
 -  Víctor Duarte
 
 ## 1. Objetivo de la Reunión
-Revisar los avances de la primera y segunda semana de desarrollo del proyecto VINILOS, creando el canvas, backlog, iteraciones(milestones), terminando el diseño UX/UI y la retrospectiva del equipo.
+Iniciar el desarrollo de la aplicación móvil "VINILOS" bajo la arquitectura MVVM, estableciendo las tareas clave del primer sprint. El objetivo es garantizar la entrega de al menos dos historias de usuario al final de esta semana, priorizando funcionalidades básicas que permitirán avanzar con un producto mínimo viable.
 
 ## 2. Temas Tratados
 
