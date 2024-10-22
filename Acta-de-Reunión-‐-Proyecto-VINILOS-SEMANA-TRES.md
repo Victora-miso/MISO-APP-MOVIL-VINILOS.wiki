@@ -30,8 +30,6 @@ Iniciar el desarrollo de la aplicación móvil "VINILOS" bajo la arquitectura MV
 - Aclarar cualquier duda técnica sobre el patrón MVVM.
 
 
-![image](https://github.com/user-attachments/assets/9861ab08-6a1e-4c1d-a580-916b3b3c1faa)
-
 ### 2.4 Estrategia de colaboración y seguimiento:
 -Acordar las herramientas de comunicación y seguimiento del proyecto (por ejemplo, JIRA, Git, Slack, etc.).
 -Establecer un flujo de trabajo eficiente (branching, integración continua, revisiones de código).
