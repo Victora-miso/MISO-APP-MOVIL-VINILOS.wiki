@@ -1,0 +1,74 @@
+**Fecha:** [14/10/2024 - 18/10/2024]  
+**Hora:** [08:00 - 09:00 PM]  
+**Lugar:** [VIRTUAL ZOOM - TEAMS]  
+**Asistentes:**  
+-  Ana Maria Solano 
+-  Julian Carvajal 
+-  Juan Esteban Herrera
+-  Víctor Duarte
+
+## 1. Objetivo de la Reunión
+Revisar los avances de la primera y segunda semana de desarrollo del proyecto VINILOS, creando el canvas, backlog, iteraciones(milestones), terminando el diseño UX/UI y la retrospectiva del equipo.
+
+## 2. Temas Tratados
+
+### 2.1 Repositorio
+- Se creó el repositorio en GitHub.
+- Se configuraron las ramas principales: `main`, `development`, y otras ramas específicas para funcionalidades.
+- Acordamos mantener una estructura clara de commits y ramas para facilitar la integración continua.
+
+### 2.2 Backlog
+- El backlog del proyecto fue estructurado y organizado en Jira.
+- Se identificaron las primeras historias de usuario, enfocadas en el registro de usuarios, exploración de vinilos y gestión de la colección personal.
+- Las historias de usuario fueron priorizadas para el MVP inicial.
+![image](https://github.com/user-attachments/assets/852d5899-f810-4be5-bb47-42ce5e91d0eb)
+
+
+### 2.3 Diseño UX/UI
+- Se presentaron prototipos de baja y alta fidelidad para las primeras pantallas de la app.
+- Se destacaron la paleta de colores, tipografía, y disposición de elementos visuales.
+- Se acordaron ajustes en la navegación, con plazos de revisión y entrega de dos días para los siguientes cambios.
+
+
+![image](https://github.com/user-attachments/assets/9861ab08-6a1e-4c1d-a580-916b3b3c1faa)
+
+
+
+### 2.4 Retrospectiva
+- **Aspectos positivos:**
+  - Buena comunicación entre desarrolladores y diseñadores.
+  - Avances significativos en el desarrollo y diseño dentro de los tiempos acordados.
+- **Áreas de mejora:**
+  - Optimización de los tiempos de entrega para las revisiones de diseño.
+  - Mejorar la documentación técnica del proyecto.
+  - Aclarar la planificación y asignación de tareas en sprints futuros.
+  - Ejecución del planning poker para estimar el esfuerzo requerido.
+
+- **Reunión:**
+
+
+Lunes
+![IMAGEN](https://github.com/user-attachments/assets/5e22e3df-8352-44c3-b459-1af47a808d78)
+
+Viernes
+![image](https://github.com/user-attachments/assets/014c96aa-a0f4-4cde-98a9-7dd249ddc16b)
+
+
+
+## 3. Conclusiones y Acuerdos
+- Mejorar la coordinación entre equipos para reducir los tiempos de revisión de diseño.
+- Asignar tareas para fortalecer la documentación técnica y realizar un seguimiento más detallado en Jira.
+- Reunión de revisión semanal programada cada lunes a la misma hora para evaluar avances.
+- Creación del Canvas en el tablero de issues en Github.
+- Creación de Milestones.
+
+## 4. Próximos Pasos
+- Integrar las primeras pantallas de UX/UI al código base.
+- Continuar el desarrollo de las funcionalidades clave del backlog.
+- Revisar la planificación del sprint actual y realizar ajustes si es necesario.
+
+**Fecha de la próxima reunión:** [21/10/2024]
+
+---
+
+[Home](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki)
