@@ -1,4 +1,4 @@
-**Fecha:** [14/10/2024 - 18/10/2024]  
+**Fecha:** [21/10/2024]  
 **Hora:** [08:00 - 09:00 PM]  
 **Lugar:** [VIRTUAL ZOOM - TEAMS]  
 **Asistentes:**  
@@ -67,7 +67,7 @@ Viernes
 - Continuar el desarrollo de las funcionalidades clave del backlog.
 - Revisar la planificación del sprint actual y realizar ajustes si es necesario.
 
-**Fecha de la próxima reunión:** [21/10/2024]
+**Fecha de la próxima reunión:** [28/10/2024]
 
 ---
 
