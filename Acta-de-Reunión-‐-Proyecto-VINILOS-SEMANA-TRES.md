@@ -12,29 +12,35 @@ Iniciar el desarrollo de la aplicación móvil "VINILOS" bajo la arquitectura MV
 
 ## 2. Temas Tratados
 
-### 2.1 Repositorio
-- Se creó el repositorio en GitHub.
-- Se configuraron las ramas principales: `main`, `development`, y otras ramas específicas para funcionalidades.
-- Acordamos mantener una estructura clara de commits y ramas para facilitar la integración continua.
+### 2.1 Introducción del proyecto y objetivos del sprint:
+- Breve repaso de los objetivos del proyecto "VINILOS".
+- Definir las metas del sprint, asegurando que todos comprendan que se deben completar al menos dos historias de usuario.
 
-### 2.2 Backlog
-- El backlog del proyecto fue estructurado y organizado en Jira.
-- Se identificaron las primeras historias de usuario, enfocadas en el registro de usuarios, exploración de vinilos y gestión de la colección personal.
+
+### 2.2 Asignación de roles y tareas:
+- Distribuir las historias de usuario entre los miembros del equipo.
+- Asegurarse de que cada miembro tenga un rol claro (frontend, backend, integración, etc.).
 - Las historias de usuario fueron priorizadas para el MVP inicial.
 ![image](https://github.com/user-attachments/assets/852d5899-f810-4be5-bb47-42ce5e91d0eb)
 
 
-### 2.3 Diseño UX/UI
-- Se presentaron prototipos de baja y alta fidelidad para las primeras pantallas de la app.
-- Se destacaron la paleta de colores, tipografía, y disposición de elementos visuales.
-- Se acordaron ajustes en la navegación, con plazos de revisión y entrega de dos días para los siguientes cambios.
+### 2.3 Revisión de la arquitectura MVVM:
+- Repaso rápido de cómo implementar la arquitectura MVVM en la app.
+- Definir las responsabilidades entre los Modelos, Vistas y ViewModels.
+- Aclarar cualquier duda técnica sobre el patrón MVVM.
 
 
 ![image](https://github.com/user-attachments/assets/9861ab08-6a1e-4c1d-a580-916b3b3c1faa)
 
+### 2.4 Estrategia de colaboración y seguimiento:
+-Acordar las herramientas de comunicación y seguimiento del proyecto (por ejemplo, JIRA, Git, Slack, etc.).
+-Establecer un flujo de trabajo eficiente (branching, integración continua, revisiones de código).
+### 2.5 Timeline y riesgos:
+- Estimar tiempos de desarrollo para cada tarea.
+- Identificar posibles riesgos (técnicos, de tiempos, dependencias).
+- Planificar acciones preventivas o correctivas.
 
-
-### 2.4 Retrospectiva
+### 2.6 Retrospectiva
 - **Aspectos positivos:**
   - Buena comunicación entre desarrolladores y diseñadores.
   - Avances significativos en el desarrollo y diseño dentro de los tiempos acordados.
