@@ -1,4 +1,4 @@
-**Fecha:** [21/10/2024]  
+**Fecha:** [28/10/2024 - 03-11-2024]  
 **Hora:** [08:00 - 09:00 PM]  
 **Lugar:** [VIRTUAL ZOOM - TEAMS]  
 **Asistentes:**  
