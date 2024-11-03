@@ -52,7 +52,12 @@ Iniciar el desarrollo de la aplicación móvil "VINILOS" bajo la arquitectura MV
 
 
 Lunes
-![image](https://github.com/user-attachments/assets/77a1f4fb-b58a-422c-aa07-4ecef5870141)
+![image](https://github.com/user-attachments/assets/b265a3cf-ac99-4e43-af2f-6345e9a325f3)
+
+Sabado
+![image](https://github.com/user-attachments/assets/8233cda2-d945-4e12-a793-d046d57937b4)
+
+
 
 
 
