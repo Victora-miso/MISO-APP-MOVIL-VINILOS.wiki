@@ -68,7 +68,7 @@ Lunes
 - Asegurar la integración de las funcionalidades en un entorno de pruebas antes de la entrega.
 - Planificación de la entrega de las historias de usuario.
 
-**Fecha de la próxima reunión:** [28/10/2024]
+**Fecha de la próxima reunión:** [05/11/2024]
 
 ---
 
