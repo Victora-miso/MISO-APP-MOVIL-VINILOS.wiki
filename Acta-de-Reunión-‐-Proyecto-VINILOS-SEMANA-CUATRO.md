@@ -8,31 +8,28 @@
 -  Víctor Duarte
 
 ## 1. Objetivo de la Reunión
-Iniciar el desarrollo de la aplicación móvil "VINILOS" bajo la arquitectura MVVM, estableciendo las tareas clave del primer sprint. El objetivo es garantizar la entrega de al menos dos historias de usuario al final de esta semana, priorizando funcionalidades básicas que permitirán avanzar con un producto mínimo viable.
+Revisión y entrega de las cuatro primeras historias de usuario del proyecto App Vinilos y planificación de los próximos pasos.
 
 ## 2. Temas Tratados
 
-### 2.1 Introducción del proyecto y objetivos del sprint:
-- Breve repaso de los objetivos del proyecto "VINILOS".
-- Definir las metas del sprint, asegurando que todos comprendan que se deben completar al menos dos historias de usuario.
+### 2.1 Entrega de las cuatro primeras historias de usuario:
+- Presentación de las historias de usuario completadas y su respectiva documentación.
+- Detalle de los criterios de aceptación y revisión de los requisitos funcionales asociados a cada historia.
+- Resolución de dudas y comentarios por parte de los asistentes.
 
 
-### 2.2 Asignación de roles y tareas:
-- Distribuir las historias de usuario entre los miembros del equipo.
-- Asegurarse de que cada miembro tenga un rol claro (frontend, backend, integración, etc.).
-- Las historias de usuario fueron priorizadas para el MVP inicial.
+### 2.2 Revisión de avances generales del proyecto:
+- Estado actual del desarrollo y próximos hitos.
+- Evaluación de la integración de las historias de usuario en el flujo de trabajo.
 
+### 2.3 Retroalimentación y ajustes:
+- Recopilación de sugerencias y observaciones sobre las historias entregadas.
+- Identificación de posibles ajustes o mejoras en las historias antes de continuar con las siguientes fases del proyecto.
 
+### 2.4 Planificación de las próximas entregas:
+-Calendario tentativo para la entrega de las siguientes historias de usuario y funcionalidades.
+-Coordinación de los recursos necesarios para cumplir con los plazos establecidos.
 
-### 2.3 Revisión de la arquitectura MVVM:
-- Repaso rápido de cómo implementar la arquitectura MVVM en la app.
-- Definir las responsabilidades entre los Modelos, Vistas y ViewModels.
-- Aclarar cualquier duda técnica sobre el patrón MVVM.
-
-
-### 2.4 Estrategia de colaboración y seguimiento:
--Acordar las herramientas de comunicación y seguimiento del proyecto (por ejemplo, JIRA, Git, Slack, etc.).
--Establecer un flujo de trabajo eficiente (branching, integración continua, revisiones de código).
 ### 2.5 Timeline y riesgos:
 - Estimar tiempos de desarrollo para cada tarea.
 - Identificar posibles riesgos (técnicos, de tiempos, dependencias).
@@ -61,11 +58,14 @@ Sabado
 
 
 
-## 3. Conclusiones y Acuerdos
-- Estimar tiempos de desarrollo para cada tarea.
-- Identificar posibles riesgos (técnicos, de tiempos, dependencias).
-- Reunión de revisión semanal programada cada lunes a la misma hora para evaluar avances.
-- Planificar acciones preventivas o correctivas.
+## 3. Acuerdos y Compromisos
+- Julian Carvajal se encargará del montaje de la arquitectura.
+- Juan Esteban Herrera se encargará del desarrollo del menú Album y Artistas.
+- Ana Maria Solano Se encargará de las dos primeras historias de Usuario.
+- Víctor Duarte se encargará de las dos ultimas historias de usuario.
+- Los equipos involucrados revisarán la documentación entregada y proporcionarán feedback adicional si es necesario.
+- Se agendará una reunión el dia sabado para realizar la integración para evaluar el progreso.
+- Se agendará una reunión el dia domingo para realizar la entrega del primer sprint.
 
 
 ## 4. Testing y entrega
