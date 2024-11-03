@@ -8,3 +8,7 @@
 
 ### Modelo de Despliegue
 ![image](https://github.com/user-attachments/assets/e9150a9d-c006-4594-8e26-f643db376279)
+---------------------------
+### Estrategia de pruebas
+
+[Estrategia de pruebas Sprint 1](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Estrat%C3%A9gia-de-pruebas)
