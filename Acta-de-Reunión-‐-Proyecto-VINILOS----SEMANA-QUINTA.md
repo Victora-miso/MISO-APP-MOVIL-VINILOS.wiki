@@ -12,7 +12,7 @@ Revisión y entrega de las cuatro primeras historias de usuario del proyecto App
 
 ## 2. Temas Tratados
 
-### 2.1 Entrega de las cuatro primeras historias de usuario:
+### 2.1 Entrega de las siguientes cuatro historias de usuario:
 - Presentación de las historias de usuario completadas y su respectiva documentación.
 - Detalle de los criterios de aceptación y revisión de los requisitos funcionales asociados a cada historia.
 - Resolución de dudas y comentarios por parte de los asistentes.
@@ -53,10 +53,6 @@ Lunes
 ![WhatsApp Image 2024-11-06 at 9 38 28 PM](https://github.com/user-attachments/assets/301a74f2-0540-4184-b9cf-5fad04133197)
 
 Sabado
-![image](https://github.com/user-attachments/assets/8233cda2-d945-4e12-a793-d046d57937b4)
-
-
-
 
 
 ## 3. Acuerdos y Compromisos
@@ -74,7 +70,7 @@ Sabado
 - Asegurar la integración de las funcionalidades en un entorno de pruebas antes de la entrega.
 - Planificación de la entrega de las historias de usuario.
 
-**Fecha de la próxima reunión:** [05/11/2024]
+**Fecha de la próxima reunión:** [12/11/2024]
 
 ---
 
