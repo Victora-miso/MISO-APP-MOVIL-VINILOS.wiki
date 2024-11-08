@@ -49,7 +49,8 @@ Revisión y entrega de las cuatro primeras historias de usuario del proyecto App
 
 
 Lunes
-![image](https://github.com/user-attachments/assets/b265a3cf-ac99-4e43-af2f-6345e9a325f3)
+
+![WhatsApp Image 2024-11-06 at 9 38 28 PM](https://github.com/user-attachments/assets/301a74f2-0540-4184-b9cf-5fad04133197)
 
 Sabado
 ![image](https://github.com/user-attachments/assets/8233cda2-d945-4e12-a793-d046d57937b4)
