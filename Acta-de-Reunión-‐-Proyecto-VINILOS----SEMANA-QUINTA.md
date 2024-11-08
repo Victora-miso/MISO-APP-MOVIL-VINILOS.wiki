@@ -1,0 +1,80 @@
+**Fecha:** [04/11/2024 - 09-11-2024]  
+**Hora:** [08:00 - 09:00 PM]  
+**Lugar:** [VIRTUAL ZOOM - TEAMS]  
+**Asistentes:**  
+-  Ana Maria Solano 
+-  Julian Carvajal 
+-  Juan Esteban Herrera
+-  Víctor Duarte
+
+## 1. Objetivo de la Reunión
+Revisión y entrega de las cuatro primeras historias de usuario del proyecto App Vinilos y planificación de los próximos pasos.
+
+## 2. Temas Tratados
+
+### 2.1 Entrega de las cuatro primeras historias de usuario:
+- Presentación de las historias de usuario completadas y su respectiva documentación.
+- Detalle de los criterios de aceptación y revisión de los requisitos funcionales asociados a cada historia.
+- Resolución de dudas y comentarios por parte de los asistentes.
+
+
+### 2.2 Revisión de avances generales del proyecto:
+- Estado actual del desarrollo y próximos hitos.
+- Evaluación de la integración de las historias de usuario en el flujo de trabajo.
+
+### 2.3 Retroalimentación y ajustes:
+- Recopilación de sugerencias y observaciones sobre las historias entregadas.
+- Identificación de posibles ajustes o mejoras en las historias antes de continuar con las siguientes fases del proyecto.
+
+### 2.4 Planificación de las próximas entregas:
+-Calendario tentativo para la entrega de las siguientes historias de usuario y funcionalidades.
+-Coordinación de los recursos necesarios para cumplir con los plazos establecidos.
+
+### 2.5 Timeline y riesgos:
+- Estimar tiempos de desarrollo para cada tarea.
+- Identificar posibles riesgos (técnicos, de tiempos, dependencias).
+- Planificar acciones preventivas o correctivas.
+
+### 2.6 Retrospectiva
+- **Aspectos positivos:**
+  - Buena comunicación entre desarrolladores y diseñadores.
+  - Avances significativos en el desarrollo y diseño dentro de los tiempos acordados.
+- **Áreas de mejora:**
+  - Optimización de los tiempos de entrega para las revisiones de diseño.
+  - Mejorar la documentación técnica del proyecto.
+  - Aclarar la planificación y asignación de tareas en sprints futuros.
+  - Ejecución del planning poker para estimar el esfuerzo requerido.
+
+- **Reunión:**
+
+
+Lunes
+![image](https://github.com/user-attachments/assets/b265a3cf-ac99-4e43-af2f-6345e9a325f3)
+
+Sabado
+![image](https://github.com/user-attachments/assets/8233cda2-d945-4e12-a793-d046d57937b4)
+
+
+
+
+
+## 3. Acuerdos y Compromisos
+- Julian Carvajal se encargará del montaje de la arquitectura.
+- Juan Esteban Herrera se encargará del desarrollo del menú Album y Artistas.
+- Ana Maria Solano Se encargará de las dos primeras historias de Usuario.
+- Víctor Duarte se encargará de las dos ultimas historias de usuario.
+- Los equipos involucrados revisarán la documentación entregada y proporcionarán feedback adicional si es necesario.
+- Se agendará una reunión el dia sabado para realizar la integración para evaluar el progreso.
+- Se agendará una reunión el dia domingo para realizar la entrega del primer sprint.
+
+
+## 4. Testing y entrega
+- Definir el proceso de pruebas para las funcionalidades desarrolladas.
+- Asegurar la integración de las funcionalidades en un entorno de pruebas antes de la entrega.
+- Planificación de la entrega de las historias de usuario.
+
+**Fecha de la próxima reunión:** [05/11/2024]
+
+---
+
+[Home](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki)
