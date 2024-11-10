@@ -8,7 +8,7 @@
 -  Víctor Duarte
 
 ## 1. Objetivo de la Reunión
-Revisión y entrega de las cuatro primeras historias de usuario del proyecto App Vinilos y planificación de los próximos pasos.
+Revisión y entrega de las siguientes cuatro historias de usuario del proyecto App Vinilos y planificación de los próximos pasos.
 
 ## 2. Temas Tratados
 
@@ -56,9 +56,9 @@ Sabado
 
 
 ## 3. Acuerdos y Compromisos
-- Julian Carvajal se encargará del montaje de la arquitectura.
+- Julian Carvajal se encargará de de los merge de las siguientes HU.
 - Ana Maria Solano Se encargará de apoyar a Julian en las dos historia de Usuario que son Consultar el listado de coleccionistas y Consultar la 
-  información detallada de coleccionista.
+  información detallada de coleccionista teniendo en cuenta que Julian la apoyo.
 - Víctor Duarte se encargará de coordinar una reunión con Mario para la revisión de la nota.
 - Los equipos involucrados revisarán la documentación entregada y proporcionarán feedback adicional si es necesario.
 - Se agendará una reunión el dia sabado para realizar la integración para evaluar el progreso.
