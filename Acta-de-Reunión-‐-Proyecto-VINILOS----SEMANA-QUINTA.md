@@ -57,9 +57,9 @@ Sabado
 
 ## 3. Acuerdos y Compromisos
 - Julian Carvajal se encargará del montaje de la arquitectura.
-- Juan Esteban Herrera se encargará del desarrollo del menú Album y Artistas.
-- Ana Maria Solano Se encargará de las dos primeras historias de Usuario.
-- Víctor Duarte se encargará de las dos ultimas historias de usuario.
+- Ana Maria Solano Se encargará de apoyar a Julian en las dos historia de Usuario que son Consultar el listado de coleccionistas y Consultar la 
+  información detallada de coleccionista.
+- Víctor Duarte se encargará de coordinar una reunión con Mario para la revisión de la nota.
 - Los equipos involucrados revisarán la documentación entregada y proporcionarán feedback adicional si es necesario.
 - Se agendará una reunión el dia sabado para realizar la integración para evaluar el progreso.
 - Se agendará una reunión el dia domingo para realizar la entrega del primer sprint.
