@@ -1,1 +1,1 @@
-[app-debug.apk.zip](https://github.com/user-attachments/files/17741238/app-debug.apk.zip)
+https://drive.google.com/drive/folders/1f3zEw1e2AruGO-f1jtc-nBPX30KZRjWh?usp=sharing
