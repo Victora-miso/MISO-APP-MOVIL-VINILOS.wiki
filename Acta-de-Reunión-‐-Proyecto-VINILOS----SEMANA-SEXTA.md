@@ -8,11 +8,11 @@
 -  Víctor Duarte
 
 ## 1. Objetivo de la Reunión
-Revisión y entrega de las siguientes cuatro historias de usuario del proyecto App Vinilos y planificación de los próximos pasos.
+Revisión y entrega de las ultimas historias de usuario del proyecto App Vinilos y planificación de los próximos pasos.
 
 ## 2. Temas Tratados
 
-### 2.1 Entrega de las siguientes cuatro historias de usuario:
+### 2.1 Entrega de las ultimas historias de usuario:
 - Presentación de las historias de usuario completadas y su respectiva documentación.
 - Detalle de los criterios de aceptación y revisión de los requisitos funcionales asociados a cada historia.
 - Resolución de dudas y comentarios por parte de los asistentes.
