@@ -49,10 +49,8 @@ Revisión y entrega de las siguientes cuatro historias de usuario del proyecto A
 
 
 Lunes
+![image](https://github.com/user-attachments/assets/c91475d7-5829-400a-bcb6-96f5684880ee)
 
-![WhatsApp Image 2024-11-06 at 9 38 28 PM](https://github.com/user-attachments/assets/301a74f2-0540-4184-b9cf-5fad04133197)
-
-Sabado
 
 
 ## 3. Acuerdos y Compromisos
@@ -70,7 +68,7 @@ Sabado
 - Asegurar la integración de las funcionalidades en un entorno de pruebas antes de la entrega.
 - Planificación de la entrega de las historias de usuario.
 
-**Fecha de la próxima reunión:** [12/11/2024]
+**Fecha de la próxima reunión:** [18/11/2024]
 
 ---
 
