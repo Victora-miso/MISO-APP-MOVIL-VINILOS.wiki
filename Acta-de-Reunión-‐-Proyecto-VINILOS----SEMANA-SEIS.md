@@ -55,13 +55,12 @@ Lunes
 
 
 ## 3. Acuerdos y Compromisos
-- Julian Carvajal se encargará de de los merge de las siguientes HU.
-- Ana Maria Solano Se encargará de apoyar a Julian en las dos historia de Usuario que son Consultar el listado de coleccionistas y Consultar la 
-  información detallada de coleccionista teniendo en cuenta que Julian la apoyo.
-- Víctor Duarte se encargará de coordinar una reunión con Mario para la revisión de la nota.
+- Julian Carvajal se encargará del reporte de perfilamiento de la app.
+- Ana Maria Solano Se encargará de la estrategía de prueebas, y la reflexión de la estimación de la iteración 1.
+- Víctor Duarte se encargará de un detalle de las micro-optimizacones realizadas.
+- Juanes se encargará de la grafica de la velocidad de la iteración 1 y el desarrollo de las ultimas HU.
 - Los equipos involucrados revisarán la documentación entregada y proporcionarán feedback adicional si es necesario.
-- Se agendará una reunión el dia sabado para realizar la integración para evaluar el progreso.
-- Se agendará una reunión el dia domingo para realizar la entrega del primer sprint.
+- Se agendará una reunión el dia domingo para realizar la entrega.
 
 
 ## 4. Testing y entrega
