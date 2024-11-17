@@ -23,6 +23,7 @@ Revisión y entrega de las ultimas historias de usuario del proyecto App Vinilos
 - Evaluación de la integración de las historias de usuario en el flujo de trabajo.
 
 ### 2.3 Retroalimentación y ajustes:
+- Mejorar el rendimiento de su aplicación Android por medio de micro-optimizaciones.
 - Recopilación de sugerencias y observaciones sobre las historias entregadas.
 - Identificación de posibles ajustes o mejoras en las historias antes de continuar con las siguientes fases del proyecto.
 
