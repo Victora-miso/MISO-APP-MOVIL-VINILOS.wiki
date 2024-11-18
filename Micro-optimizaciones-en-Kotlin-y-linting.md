@@ -19,19 +19,23 @@ Herramientas como Kotlin Lint o Detekt aseguran que el código cumple con los es
 ## Optimización del rendimiento
 Al identificar áreas de mejora en el código, el linting puede sugerir cambios que hagan tu aplicación más eficiente, como evitar operaciones innecesarias o mejorar la gestión de recursos.
 
-### Paquete de Pruebas: Las pruebas se organizan en un paquete específico, por ejemplo, com.alphazetakapp.misoappvinilos. Este es el paquete donde se agrupan todas las pruebas relacionadas con la aplicación.
+## Mantener un código legible y consistente
 
-### Importaciones: Se importan las clases necesarias para realizar las pruebas. Esto incluye:
-    - Clases de Espresso para interactuar con la interfaz de usuario.
-    - Clases de JUnit para estructurar las pruebas.
-    - Clase de Prueba: Cada clase de prueba representa un conjunto de pruebas relacionadas. En este caso, tenemos dos clases:
-        - TestArtistas: Contiene las pruebas relacionadas con la visualización de artistas.
-        - TestAlbum: Contiene las pruebas relacionadas con la visualización de álbumes.
+En equipos de desarrollo, es esencial que el código sea comprensible para todos los miembros. Las herramientas de linting ayudan a estandarizar el estilo del código, promoviendo consistencia en aspectos como:
 
-### Regla de Actividad:
-    - ```@Rule``` se utiliza para establecer un escenario de actividad. En este caso, ```ActivityScenarioRule<MainActivity>``` se utiliza para iniciar la MainActivity antes de que se ejecuten las pruebas. Esto garantiza que cada prueba comience con la actividad en un estado limpio.
+- Convenciones de nombres.
+- Formateo.
+- Uso adecuado de las estructuras de control.
 
-### Métodos de Prueba: Cada método dentro de la clase de prueba representa un caso de prueba específico. Se anotan con ```@Test``` para que JUnit los reconozca como métodos de prueba.
+## Cumplimiento de normas de seguridad
+
+El linting ayuda a identificar vulnerabilidades de seguridad, como la manipulación insegura de datos, uso inadecuado de permisos o exposición de datos sensibles, antes de que se conviertan en problemas graves.
+
+## Integración con CI/CD
+
+Las herramientas de linting pueden integrarse fácilmente en pipelines de integración y despliegue continuo (CI/CD). Esto asegura que todo el código que entra en el repositorio sigue los estándares definidos y reduce la necesidad de revisiones manuales.
+
+
 
 #### Pruebas:
 
