@@ -1,4 +1,4 @@
-# Propuesta de Pruebas Funcionales Automatizadas E2E con Espresso
+
 ## Objetivo
 
 Inspeccionar el código en Kotlin utilizando herramientas de linting es importante por varias razones, ya que estas herramientas están diseñadas para mejorar la calidad, mantenibilidad y seguridad del código. Aquí te explico los motivos principales:
