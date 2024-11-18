@@ -18,9 +18,9 @@
 
 ---------------------------
 ### Micro optimizaciones y perfilamiento
-![Micro optimizaciones con linting](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Micro-optimizaciones-en-Kotlin-y-linting)
+[Micro optimizaciones con linting](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Micro-optimizaciones-en-Kotlin-y-linting)
 
-![Reporte de perfilamiento](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Reporte-1-de-Perfilamiento-de-la-App)
+[Reporte de perfilamiento](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Reporte-1-de-Perfilamiento-de-la-App)
 
 ---------------------------
 ### Estrategia de pruebas
