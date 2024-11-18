@@ -24,7 +24,7 @@ Revisión y entrega de las ultimas historias de usuario del proyecto App Vinilos
 
 ### 2.3 Retroalimentación y ajustes:
 - Mejorar el rendimiento de su aplicación Android por medio de micro-optimizaciones.
-[Micro-optimizaciones](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Acta-de-Reuni%C3%B3n-%E2%80%90-Proyecto-VINILOS----SEMANA-SEIS)
+[Micro-optimizaciones](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Micro-optimizaciones-en-Kotlin-y-linting)
 - Recopilación de sugerencias y observaciones sobre las historias entregadas.
 - Identificación de posibles ajustes o mejoras en las historias antes de continuar con las siguientes fases del proyecto.
 
