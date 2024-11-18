@@ -8,6 +8,10 @@
 
 ### Modelo de Despliegue
 ![image](https://github.com/user-attachments/assets/e9150a9d-c006-4594-8e26-f643db376279)
+
+### Modelo de Paquetes
+![image](https://github.com/user-attachments/assets/de9185d6-0466-47c7-a0b8-0421e18e5b5d)
+
 ---------------------------
 ### Estrategia de pruebas
 
