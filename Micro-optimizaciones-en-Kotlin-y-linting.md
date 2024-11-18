@@ -65,7 +65,7 @@ Para los desarrolladores que comienzan con Kotlin, las sugerencias del linter si
 5. Solucionar los errores
 ![image](https://github.com/user-attachments/assets/19c97563-08bd-49fb-b701-a4d61c9f3e3f)
 
-![image](https://github.com/user-attachments/assets/c4269115-d67e-4ffc-9202-f623a3c67a29)
+6. Codigo sin errores
 
 ![image](https://github.com/user-attachments/assets/364ab93c-d1e5-4190-9a05-227c4b3486c1)
 
