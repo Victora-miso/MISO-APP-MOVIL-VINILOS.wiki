@@ -25,4 +25,4 @@
 ---------------------------
 ### Estrategia de pruebas
 
-[Estrategia de pruebas Sprint 1](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Estrat%C3%A9gia-de-pruebas)
+[Estrategia de pruebas Sprint 2](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Estrat%C3%A9gia-de-pruebas)
