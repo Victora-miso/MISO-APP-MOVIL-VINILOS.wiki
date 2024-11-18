@@ -10,6 +10,8 @@ Alcance
 - Visualización de los detalles de un artista.
 - Visualización de la lista de álbumes.
 - Visualización de los detalles de un álbum.
+- Visualización de la lista de coleccionistas.
+- Visualización de los detalles de un coleccionista.
 
 ## Herramientas:
 
@@ -38,6 +40,9 @@ Alcance
    - testDetalleArtista(): Verifica que se muestre el detalle de un artista al seleccionar uno de la lista.
    - testListadoAlbum(): Verifica que la lista de álbumes se muestre correctamente.
    - testDetalleAlbum(): Verifica que se muestre el detalle de un álbum al seleccionar uno de la lista.
+   - testListadoCollectors(): Verifica que la lista de artistas se muestre correctamente.
+   - testDetalleCollector(): Verifica que se muestre el detalle de un artista al seleccionar uno de la lista.
+
 
 #### Interacciones con la Interfaz de Usuario:
    - onView(): Se utiliza para encontrar una vista específica en la interfaz de usuario.
