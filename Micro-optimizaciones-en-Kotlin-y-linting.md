@@ -35,7 +35,12 @@ El linting ayuda a identificar vulnerabilidades de seguridad, como la manipulaci
 
 Las herramientas de linting pueden integrarse fácilmente en pipelines de integración y despliegue continuo (CI/CD). Esto asegura que todo el código que entra en el repositorio sigue los estándares definidos y reduce la necesidad de revisiones manuales.
 
+## Fomentar el aprendizaje
+Para los desarrolladores que comienzan con Kotlin, las sugerencias del linter sirven como guía para aprender las mejores prácticas y evitar patrones de código no recomendados.
 
+### Herramientas
+
+- Kotlin Lint: Herramienta oficial que detecta problemas de estilo y sugerencias idiomáticas.
 
 #### Pruebas:
 
