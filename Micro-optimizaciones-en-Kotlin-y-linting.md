@@ -50,6 +50,8 @@ Para los desarrolladores que comienzan con Kotlin, las sugerencias del linter si
 
 ![image](https://github.com/user-attachments/assets/8930c568-94dd-4a65-877d-3c408d18bef4)
 
+3. Dar clic en "Analize"
+
 ![image](https://github.com/user-attachments/assets/5c957c7a-cd76-4b63-82f2-f3090f138c84)
 
 ![image](https://github.com/user-attachments/assets/0ddcb010-55c9-43d3-b7d7-1ccb57a3102e)
