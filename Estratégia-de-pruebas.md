@@ -2,6 +2,9 @@
 ## Objetivo
 
 El objetivo de esta propuesta es implementar pruebas funcionales automatizadas de extremo a extremo (E2E) para la aplicación de vinilos "MisoApp". Se enfocará en validar las funcionalidades relacionadas con la visualización de artistas y álbumes, asegurando que las interacciones del usuario se comporten como se espera.
+
+## Objetivos Específicos:
+1. Desarrollar pruebas para validar la comunicación y la interacción fluida entre el menú de la aplicación y los diferentes componentes del sistema, así como garantizar la correcta interacción entre la base de datos de Heroku y la aplicación.
 Alcance
 
 ## Las pruebas se centrarán en las siguientes funcionalidades:
@@ -13,12 +16,30 @@ Alcance
 - Visualización de la lista de coleccionistas.
 - Visualización de los detalles de un coleccionista.
 
+## Presupuesto de pruebas:
+### Recursos humanos:
+El equipo de pruebas estará compuesto por un tester junior con experiencia básica en Espresso y JUnit, este profesional dedicará cuatro (4) hora por sprint al proceso de desarrollo de las pruebas funcionales sumando un total de ocho (8) horas en todo el proyecto.
+### Recursos Computacionales:
+Para llevar a cabo las pruebas del aplicativo "Vinilos" es necesario tener un computador con las siguientes especificaciones o mejores:
+Para linux:
+![imagen](https://github.com/user-attachments/assets/b087e371-b812-4c84-a99a-2f9da375a3d3)
+![imagen](https://github.com/user-attachments/assets/8a00de9d-4021-464f-a616-97c775400314)
+![imagen](https://github.com/user-attachments/assets/40a6b2e2-6b78-4170-9182-7fcac287a5d0)
+![imagen](https://github.com/user-attachments/assets/973a0080-cc74-423d-9734-6c7881348f29)
+
 ## Herramientas:
 
 - Espresso: Para la automatización de pruebas en aplicaciones Android.
 - JUnit: Para la estructuración y ejecución de pruebas.
 
 ## Estructura de las pruebas funcionales:
+
+### TNT (Técnicas, Niveles y Tipos) de pruebas:
+Nivel|Tipo|Técnica|Objetivo|Métodos
+-----|----|-------|--------|-------
+Integración|Funcionales, positivas de caja negra|Pruebas de integración automatizadas utilizando un framework como Espresso. Estas pruebas serán definidas por un humano y se centrarán en validar la comunicación y la interacción fluida entre el menú del aplicativo, los diferentes componentes del sistema, como lo son los músicos, los álbumes y los coleccionistas y la correcta interacción entre la base de datos del Heroku y el aplicativo.|Desarrollar pruebas para validar la comunicación y la interacción fluida entre el menú de la aplicación y los diferentes componentes del sistema, así como garantizar la correcta interacción entre la base de datos de Heroku y la aplicación.|testListadoArtista(), testListadoAlbum(), testListadoCollectors()
+Sistema|Funcionales positivas de caja negra|Pruebas de sistema automatizadas utilizando Espresso. Estas pruebas serán definidas por un humano generando varias entradas para interactuar con la aplicación simulando el comportamiento del usuario al ingresar al detalle de algún artista, álbum o coleccionistas. Estas pruebas se ejecutarán de forma automatizada tras cada iteración.|Desarrollar pruebas para validar la funcionalidad del sistema para ver el detalle de algún artista, álbum o coleccionistas.|testDetalleArtista(), testDetalleAlbum(), testDetalleCollector()
+
 
 ### Paquete de Pruebas: Las pruebas se organizan en un paquete específico, por ejemplo, com.alphazetakapp.misoappvinilos. Este es el paquete donde se agrupan todas las pruebas relacionadas con la aplicación.
 
