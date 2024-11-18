@@ -13,6 +13,10 @@
 ![image](https://github.com/user-attachments/assets/de9185d6-0466-47c7-a0b8-0421e18e5b5d)
 
 ---------------------------
+### Gráfico de velocidad
+![image](https://github.com/user-attachments/assets/7bca6f34-6249-4ff2-a0f2-1307958dc0d2)
+
+---------------------------
 ### Estrategia de pruebas
 
 [Estrategia de pruebas Sprint 1](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Estrat%C3%A9gia-de-pruebas)
