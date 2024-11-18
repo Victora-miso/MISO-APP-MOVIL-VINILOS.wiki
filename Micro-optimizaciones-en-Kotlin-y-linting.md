@@ -46,7 +46,7 @@ Para los desarrolladores que comienzan con Kotlin, las sugerencias del linter si
 
 ## ¿Cómo ejecutar las pruebas?
 1. Abrir el proyecto en Android Studio
-2. Dar clic derecho sobre el test que se desee correr y dar clic en la opción "Run"
+2. Seleccionar en el memú el item code y despues dar clic en "Inspect Code"
 
 ![image](https://github.com/user-attachments/assets/8930c568-94dd-4a65-877d-3c408d18bef4)
 
