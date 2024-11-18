@@ -44,27 +44,29 @@ Para los desarrolladores que comienzan con Kotlin, las sugerencias del linter si
 
 #### Pruebas:
 
-   - testListadoArtista(): Verifica que la lista de artistas se muestre correctamente.
-   - testDetalleArtista(): Verifica que se muestre el detalle de un artista al seleccionar uno de la lista.
-   - testListadoAlbum(): Verifica que la lista de álbumes se muestre correctamente.
-   - testDetalleAlbum(): Verifica que se muestre el detalle de un álbum al seleccionar uno de la lista.
-
-#### Interacciones con la Interfaz de Usuario:
-   - onView(): Se utiliza para encontrar una vista específica en la interfaz de usuario.
-   - perform(): Se utiliza para realizar una acción en la vista encontrada (como hacer clic).
-   - check(): Se utiliza para verificar el estado de la vista (como asegurarse de que está visible).
-
-#### Acciones en Listas:
-Para interactuar con elementos en un RecyclerView, se utiliza actionOnItemAtPosition(), lo que permite realizar acciones en elementos específicos de la lista.
-
-#### Verificaciones:
-Se utilizan métodos de aserción como matches() para comprobar que una vista cumple con ciertas condiciones (por ejemplo, que está visible).
-
 ## ¿Cómo ejecutar las pruebas?
 1. Abrir el proyecto en Android Studio
-2. Ubicar la ruta app/src/androidTest/java/com/alphazetakapp/misoappvinilos:
+2. Dar clic derecho sobre el test que se desee correr y dar clic en la opción "Run"
 
-    ![image](https://github.com/user-attachments/assets/806bd5b5-3e26-4a39-b6a1-6d6d738ecc8b)
-3. Dar clic derecho sobre el test que se desee correr y dar clic en la opción "Run"
+![image](https://github.com/user-attachments/assets/8930c568-94dd-4a65-877d-3c408d18bef4)
 
-    ![image](https://github.com/user-attachments/assets/b3fb479f-9914-4539-9eef-634ea067fb06)
+![image](https://github.com/user-attachments/assets/5c957c7a-cd76-4b63-82f2-f3090f138c84)
+
+![image](https://github.com/user-attachments/assets/0ddcb010-55c9-43d3-b7d7-1ccb57a3102e)
+
+![image](https://github.com/user-attachments/assets/1c4aecb2-19c2-4798-8fa6-6134b1c83e6f)
+
+
+![image](https://github.com/user-attachments/assets/19c97563-08bd-49fb-b701-a4d61c9f3e3f)
+
+![image](https://github.com/user-attachments/assets/c4269115-d67e-4ffc-9202-f623a3c67a29)
+
+![image](https://github.com/user-attachments/assets/364ab93c-d1e5-4190-9a05-227c4b3486c1)
+
+
+
+
+
+
+
+
