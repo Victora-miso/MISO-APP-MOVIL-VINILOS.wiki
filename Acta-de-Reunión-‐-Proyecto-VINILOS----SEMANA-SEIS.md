@@ -69,6 +69,7 @@ Lunes
 - Definir el proceso de pruebas para las funcionalidades desarrolladas.
 - Asegurar la integración de las funcionalidades en un entorno de pruebas antes de la entrega.
 - Planificación de la entrega de las historias de usuario.
+- Documentación de la estrategía de pruebas [Estrategía](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Estrat%C3%A9gia-de-pruebas)
 
 **Fecha de la próxima reunión:** [18/11/2024]
 
