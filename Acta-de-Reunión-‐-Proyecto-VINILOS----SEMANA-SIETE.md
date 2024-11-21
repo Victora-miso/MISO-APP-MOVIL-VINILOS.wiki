@@ -52,7 +52,8 @@ Revisión y entrega de las ultimas historias de usuario del proyecto App Vinilos
 
 
 Lunes
-![image](https://github.com/user-attachments/assets/c91475d7-5829-400a-bcb6-96f5684880ee)
+
+![image](https://github.com/user-attachments/assets/3da67834-e372-454d-8b42-b4f210b158c0)
 
 
 
