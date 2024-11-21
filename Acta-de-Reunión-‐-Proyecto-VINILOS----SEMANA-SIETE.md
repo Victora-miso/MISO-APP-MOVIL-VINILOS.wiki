@@ -8,7 +8,7 @@
 -  Víctor Duarte
 
 ## 1. Objetivo de la Reunión
-Revisión y entrega de las ultimas historias de usuario del proyecto App Vinilos y planificación de los próximos pasos.
+Revisión final de la arquitectura, experiencia de usuario y entrega de las ultimas historias de usuario del proyecto App Vinilos y planificación de los próximos pasos de entrega.
 
 ## 2. Temas Tratados
 
@@ -16,6 +16,7 @@ Revisión y entrega de las ultimas historias de usuario del proyecto App Vinilos
 - Presentación de las historias de usuario completadas y su respectiva documentación.
 - Detalle de los criterios de aceptación y revisión de los requisitos funcionales asociados a cada historia.
 - Resolución de dudas y comentarios por parte de los asistentes.
+- Diseño universal y la experiencia de usuario.
 
 
 ### 2.2 Revisión de avances generales del proyecto:
@@ -23,9 +24,7 @@ Revisión y entrega de las ultimas historias de usuario del proyecto App Vinilos
 - Evaluación de la integración de las historias de usuario en el flujo de trabajo.
 
 ### 2.3 Retroalimentación y ajustes:
-- Mejorar el rendimiento de su aplicación Android por medio de micro-optimizaciones.
-[Micro-optimizaciones](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Micro-optimizaciones-en-Kotlin-y-linting)
-- Documento de perfilamiento [Perfilamiento-de-la-App](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Reporte-1-de-Perfilamiento-de-la-App)
+- Mejorar la experiencia de usuario.
 - Recopilación de sugerencias y observaciones sobre las historias entregadas.
 - Identificación de posibles ajustes o mejoras en las historias antes de continuar con las siguientes fases del proyecto.
 
@@ -58,10 +57,15 @@ Lunes
 
 
 ## 3. Acuerdos y Compromisos
-- Julian Carvajal se encargará del reporte de perfilamiento de la app.
-- Ana Maria Solano Se encargará de la estrategía de prueebas, y la reflexión de la estimación de la iteración 1.
-- Víctor Duarte se encargará de un detalle de las micro-optimizacones realizadas.
-- Juanes se encargará de la grafica de la velocidad de la iteración 1 y el desarrollo de las ultimas HU.
+
+
+- Víctor Duarte se encargará de la ejecución del Test de Accesibilidad y se encargará de realizar los ajustes recomendados por el aplicativo Test de 
+ Accesibilidad para la lista de artistas y su detalle.
+- Julian Carvajal se encargará de los ajustes recomendados por el aplicativo Test de Accesibilidad para la lista album y el detalle
+- Ana Maria Solano Se encargará de la estrategía de pruebas, y se encargará de los ajustes recomendados por el aplicativo Test de Accesibilidad para la 
+  lista coleccionista y el detalle.
+- Juanes se encargará de la grafica de la velocidad de la iteración 1 y  se encargará de los ajustes recomendados por el aplicativo Test de Accesibilidad 
+  para las ultimas HU.
 - Los equipos involucrados revisarán la documentación entregada y proporcionarán feedback adicional si es necesario.
 - Se agendará una reunión el dia domingo para realizar la entrega.
 
