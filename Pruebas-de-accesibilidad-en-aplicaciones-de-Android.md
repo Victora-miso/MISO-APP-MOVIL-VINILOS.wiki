@@ -39,8 +39,8 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 
 ## Pruebas Visuales
 
-![screen1](https://github.com/user-attachments/assets/7b7adfbc-fb7a-49d9-b2df-6630db3d3fea)
-![screen2](https://github.com/user-attachments/assets/379192c9-7e99-4a6e-9b22-373c5b587a3a)
+![screen1](https://github.com/user-attachments/assets/7b7adfbc-fb7a-49d9-b2df-6630db3d3fea)![screen2](https://github.com/user-attachments/assets/379192c9-7e99-4a6e-9b22-373c5b587a3a)
+
 ![screen3](https://github.com/user-attachments/assets/189acd12-d1ad-4d99-b003-dd6ec8c84c6b)
 ![screen4](https://github.com/user-attachments/assets/3c229cf3-9128-4b90-b385-2dcfbddc9e77)
 ![screen5](https://github.com/user-attachments/assets/e05787a6-7924-4a2e-9d56-c6614602d854)
