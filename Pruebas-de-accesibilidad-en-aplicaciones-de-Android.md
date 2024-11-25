@@ -38,9 +38,19 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 ---
 
 ## Pruebas Visuales
-*(Agrega aquí las imágenes comparativas de los problemas detectados antes y cómo quedaron tras las mejoras)*
 
+![screen1](https://github.com/user-attachments/assets/7b7adfbc-fb7a-49d9-b2df-6630db3d3fea)
+![screen2](https://github.com/user-attachments/assets/379192c9-7e99-4a6e-9b22-373c5b587a3a)
+![screen3](https://github.com/user-attachments/assets/189acd12-d1ad-4d99-b003-dd6ec8c84c6b)
+![screen4](https://github.com/user-attachments/assets/3c229cf3-9128-4b90-b385-2dcfbddc9e77)
+![screen5](https://github.com/user-attachments/assets/e05787a6-7924-4a2e-9d56-c6614602d854)
+![screen6](https://github.com/user-attachments/assets/7b2311ba-3f4e-4120-a401-74eea8cfec59)
+![screen7](https://github.com/user-attachments/assets/a8187707-fb12-423d-98d6-4e74ea432dc0)
+![screen8](https://github.com/user-attachments/assets/9c38bb28-e580-4643-b73f-c38e3a6b9ef0)
+![screen9](https://github.com/user-attachments/assets/e85517ad-a0e3-4121-89da-5681f5410e42)
 ---
+
+
 
 ## Próximos Pasos
 1. **Monitoreo continuo**: Revisar la accesibilidad en cada iteración del producto.
