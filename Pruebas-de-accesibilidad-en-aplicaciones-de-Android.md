@@ -69,8 +69,7 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 | **Vista Detalle Coleccionista** | **Sugerencia Detalle Coleccionista** |
 |------------------------|-------------------------|
 | <img src="https://github.com/user-attachments/assets/051bdfe9-72cb-449f-968e-0d02fdd2754e" alt="Lista Album 1" width="400"/> | <img src="https://github.com/user-attachments/assets/21b13f28-acfc-4605-8a97-f1dff3d78a9f" alt="Lista Album 2" width="400"/> |
-
-
+| <img src="https://github.com/user-attachments/assets/225e39c7-8cfc-4a38-99e5-c79be4afdb80" alt="Lista Album 1" width="400"/> | <img src="https://github.com/user-attachments/assets/89017af8-7b3c-404e-976f-54eada75ea86" alt="Lista Album 2" width="400"/> |
 
 ---
 
