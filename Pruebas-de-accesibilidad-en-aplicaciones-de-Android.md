@@ -49,5 +49,5 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 
 ---
 
-**Nota:** Este documento puede actualizarse con más detalles según se realicen nuevas pruebas y mejoras.
+
 
