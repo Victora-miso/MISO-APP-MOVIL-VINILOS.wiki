@@ -44,8 +44,9 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 ![4](https://github.com/user-attachments/assets/35ce34a2-bb79-4369-b4ca-8b9c4e8989da)
 
 - **Antes**: Vista Detalle Album.
-![2](https:/
-![3](https://github.com/user-attachments/assets/d1c2625e-bae9-4cb0-ab98-7b900db723c8)
+![2](https://github.com/user-attachments/assets/0a59d117-1b4b-4094-8754-543ce4e22408)
+![3](https://github.com/user-attachments/assets/7477b56a-e2fe-4af6-ba9f-e350787faead)
+
 ---
 
 ## Próximos Pasos
