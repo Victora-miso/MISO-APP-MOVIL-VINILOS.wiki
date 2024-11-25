@@ -42,3 +42,9 @@ Se realizarán reuniones semanales todos los lunes a las 8:00 p.m. a 9:00 p.m Du
 |Semana 5|  [Acta](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Acta-de-Reuni%C3%B3n-%E2%80%90-Proyecto-VINILOS----SEMANA-QUINTA)    |
 |Semana 6| [Acta](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Acta-de-Reuni%C3%B3n-%E2%80%90-Proyecto-VINILOS----SEMANA-SEIS)|
 |Semana 7| [Acta](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Acta-de-Reuni%C3%B3n-%E2%80%90-Proyecto-VINILOS----SEMANA-SIETE)|
+
+
+
+## Accesibilidad de la app
+
+https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Pruebas-de-accesibilidad-en-aplicaciones-de-Android
