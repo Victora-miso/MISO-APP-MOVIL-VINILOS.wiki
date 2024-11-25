@@ -45,6 +45,9 @@ Se realizarán reuniones semanales todos los lunes a las 8:00 p.m. a 9:00 p.m Du
 
 
 
-## Accesibilidad de la app
+## Accesibilidad en Apps móviles
 
-https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Pruebas-de-accesibilidad-en-aplicaciones-de-Android
+|Accesibilidad | Link     |
+|-----------|----------|
+|Versión 1 |[Prueba 1](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Pruebas-de-accesibilidad-en-aplicaciones-de-Android) |
+
