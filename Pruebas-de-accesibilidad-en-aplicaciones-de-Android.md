@@ -50,6 +50,11 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 | <img src="https://github.com/user-attachments/assets/a08678e5-1477-4be2-97bf-c887abefafc9" alt="Lista Album 1" width="400"/> | <img src="https://github.com/user-attachments/assets/b3b218f5-33e0-4bb6-863a-3315066d9888" alt="Lista Album 2" width="400"/> |
 
 
+| **Vista Menú** | **Sugerencia Menú** |
+|------------------------|-------------------------|
+| <img src="https://github.com/user-attachments/assets/044a0305-6d76-4dbd-adc2-4b7b87acf457" alt="Lista Album 1" width="400"/> | <img src="https://github.com/user-attachments/assets/17a188b9-58fe-48bb-a328-063a2949a45a" alt="Lista Album 2" width="400"/> |
+
+
 ---
 
 ## Próximos Pasos
