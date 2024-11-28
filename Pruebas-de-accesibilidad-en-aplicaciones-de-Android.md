@@ -50,7 +50,6 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 | <img src="https://github.com/user-attachments/assets/35ce34a2-bb79-4369-b4ca-8b9c4e8989da" alt="Lista Album 2" width="200"/> |
 
 
-- **Antes**:
 | **Antes**             |                          | **Después**            |                          |
 | **Vista Detalle Album** | **Sugerencia Detalle Album** |**Vista Detalle Album** | **Sugerencia Detalle Album** |
 |------------------------|-------------------------|------------------------|-------------------------|
