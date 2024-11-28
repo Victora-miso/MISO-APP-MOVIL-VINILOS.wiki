@@ -59,7 +59,7 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 
 | **Vista Lista Artista** | **Sugerencia Lista Artista** |
 |------------------------|-------------------------|
-| ![image](https://github.com/user-attachments/assets/0f0f391e-4c65-4a15-9b13-254d30f724b3) | <img src="https://github.com/user-attachments/assets/35ce34a2-bb79-4369-b4ca-8b9c4e8989da" alt="Lista Album 2" width="400"/> |
+| ![image](https://github.com/user-attachments/assets/0f0f391e-4c65-4a15-9b13-254d30f724b3) | ![image](https://github.com/user-attachments/assets/97b1879e-3d0a-45f5-b96d-f91177047a35) |
 
 | **Vista Detalle Artista** | **Sugerencia Detalle Artista** |
 |------------------------|-------------------------|
