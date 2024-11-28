@@ -61,6 +61,14 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 |------------------------|-------------------------|
 | <img src="https://github.com/user-attachments/assets/1b1d8580-4f11-4fa3-baae-e7b47cad5350" alt="Lista Album 1" width="400"/> | <img src="https://github.com/user-attachments/assets/430d0613-ea3c-44e8-a96a-6b13f94b7997" alt="Lista Album 2" width="400"/> |
 
+- **Antes**:
+
+| **Vista Detalle Artista** | **Sugerencia Detalle Artista** |
+|------------------------|-------------------------|
+| <img src="https://github.com/user-attachments/assets/5c8e323b-d07f-4f06-ada5-24a64bd1e75c" alt="Lista Album 1" width="400"/> | <img src="https://github.com/user-attachments/assets/b3b218f5-33e0-4bb6-863a-3315066d9888" alt="Lista Album 2" width="400"/> |
+
+- **Despues**:
+
 | **Vista Detalle Artista** | **Sugerencia Detalle Artista** |
 |------------------------|-------------------------|
 | <img src="https://github.com/user-attachments/assets/5c8e323b-d07f-4f06-ada5-24a64bd1e75c" alt="Lista Album 1" width="400"/> | <img src="https://github.com/user-attachments/assets/b3b218f5-33e0-4bb6-863a-3315066d9888" alt="Lista Album 2" width="400"/> |
