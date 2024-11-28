@@ -66,7 +66,7 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 
 - **Menú**:
 
-| **Antes**            | **Después**           | **Antes**            | **Después**           |
+| **Antes**            |                       | **Después**            |            |
 |----------------------|-----------------------|----------------------|-----------------------|
 | **Vista Menú**       | **Sugerencia Menú**    | **Vista Menú**       | **Sugerencia Menú**    |
 | <img src="https://github.com/user-attachments/assets/044a0305-6d76-4dbd-adc2-4b7b87acf457" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/17a188b9-58fe-48bb-a328-063a2949a45a" alt="Lista Album 2" width="200"/> | <img src="https://github.com/user-attachments/assets/cdf6ea2f-0e39-4881-88ce-ddb062f736c4" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/17a188b9-58fe-48bb-a328-063a2949a45a" alt="Lista Album 2" width="200"/> |
