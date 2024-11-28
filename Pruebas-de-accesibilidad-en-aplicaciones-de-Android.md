@@ -64,15 +64,13 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 | **Vista Detalle Artista** | **Sugerencia Detalle Artista** | **Vista Detalle Artista** | **Sugerencia Detalle Artista** |
 | <img src="https://github.com/user-attachments/assets/5c8e323b-d07f-4f06-ada5-24a64bd1e75c" alt="Detalle Artista 1" width="200"/> | <img src="https://github.com/user-attachments/assets/b3b218f5-33e0-4bb6-863a-3315066d9888" alt="Detalle Artista 2" width="200"/> | <img src="https://github.com/user-attachments/assets/add895b0-a0aa-4c74-a13c-6aff598e9835" alt="Detalle Artista 3" width="200"/> | <img src="https://github.com/user-attachments/assets/10120d51-afe7-44f4-8a35-353846ee1838" alt="Detalle Artista 4" width="200"/> |
 
-- **Menú Artista**:
+- **Menú**:
 
-| **Vista Menú** | **Sugerencia Menú** |
-|------------------------|-------------------------|
-| <img src="https://github.com/user-attachments/assets/044a0305-6d76-4dbd-adc2-4b7b87acf457" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/17a188b9-58fe-48bb-a328-063a2949a45a" alt="Lista Album 2" width="200"/> |
+| **Antes**            | **Después**           | **Antes**            | **Después**           |
+|----------------------|-----------------------|----------------------|-----------------------|
+| **Vista Menú**       | **Sugerencia Menú**    | **Vista Menú**       | **Sugerencia Menú**    |
+| <img src="https://github.com/user-attachments/assets/044a0305-6d76-4dbd-adc2-4b7b87acf457" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/17a188b9-58fe-48bb-a328-063a2949a45a" alt="Lista Album 2" width="200"/> | <img src="https://github.com/user-attachments/assets/cdf6ea2f-0e39-4881-88ce-ddb062f736c4" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/17a188b9-58fe-48bb-a328-063a2949a45a" alt="Lista Album 2" width="200"/> |
 
-| **Vista Menú** | **Sugerencia Menú** |
-|------------------------|-------------------------|
-| <img src="https://github.com/user-attachments/assets/044a0305-6d76-4dbd-adc2-4b7b87acf457" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/17a188b9-58fe-48bb-a328-063a2949a45a" alt="Lista Album 2" width="200"/> |
 
 - **Menú Coleccionista**:
 
