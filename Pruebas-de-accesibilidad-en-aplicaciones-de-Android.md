@@ -43,26 +43,26 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 
 | **Antes**              |                        | **Después**              |                       |
 |------------------------|--------------------------|------------------------|--------------------------|
-| **Vista Lista Album** <br> **Sugerencia Lista Album** | **Vista Lista Album** <br> **Sugerencia Lista Album** | 
-| <img src="https://github.com/user-attachments/assets/dfa5e4cb-9c3c-4449-a651-5e5abc45637f" alt="Lista Album 1" width="200"/> <br> <img src="https://github.com/user-attachments/assets/35ce34a2-bb79-4369-b4ca-8b9c4e8989da" alt="Lista Album 2" width="200"/> | <img src="https://github.com/user-attachments/assets/028c9ab2-89fb-4111-ab90-5a9248b792b9" alt="Lista Album 1" width="200"/> <br> <img src="https://github.com/user-attachments/assets/35ce34a2-bb79-4369-b4ca-8b9c4e8989da" alt="Lista Album 2" width="200"/> |
+| **Vista Lista Album** | **Sugerencia Lista Album** | **Vista Lista Album** | **Sugerencia Lista Album** |
+| <img src="https://github.com/user-attachments/assets/dfa5e4cb-9c3c-4449-a651-5e5abc45637f" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/35ce34a2-bb79-4369-b4ca-8b9c4e8989da" alt="Lista Album 2" width="200"/> | <img src="https://github.com/user-attachments/assets/028c9ab2-89fb-4111-ab90-5a9248b792b9" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/35ce34a2-bb79-4369-b4ca-8b9c4e8989da" alt="Lista Album 2" width="200"/> |
 
 | **Antes**             |                          | **Después**            |                          |
 |------------------------|--------------------------|------------------------|--------------------------|
-| **Vista Detalle Album** <br> **Sugerencia Detalle Album** | **Vista Detalle Album** <br> **Sugerencia Detalle Album** |
-| <img src="https://github.com/user-attachments/assets/a08678e5-1477-4be2-97bf-c887abefafc9" alt="Lista Album 1" width="200"/> <br> <img src="https://github.com/user-attachments/assets/b3b218f5-33e0-4bb6-863a-3315066d9888" alt="Lista Album 2" width="200"/> | <img src="https://github.com/user-attachments/assets/bbc1416a-8d09-4816-9509-057b7a01554f" alt="Lista Album 1" width="200"/> <br> <img src="https://github.com/user-attachments/assets/b3b218f5-33e0-4bb6-863a-3315066d9888" alt="Lista Album 2" width="200"/> |
+| **Vista Detalle Album** | **Sugerencia Detalle Album** | **Vista Detalle Album** | **Sugerencia Detalle Album** |
+| <img src="https://github.com/user-attachments/assets/a08678e5-1477-4be2-97bf-c887abefafc9" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/b3b218f5-33e0-4bb6-863a-3315066d9888" alt="Lista Album 2" width="200"/> | <img src="https://github.com/user-attachments/assets/bbc1416a-8d09-4816-9509-057b7a01554f" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/b3b218f5-33e0-4bb6-863a-3315066d9888" alt="Lista Album 2" width="200"/> |
 
 - **Menú Artista**:
 
 | **Antes**             |                          | **Después**            |                          |
 |------------------------|--------------------------|------------------------|--------------------------|
-| **Vista Lista Artista** <br> **Sugerencia Lista Artista** | **Vista Lista Artista** <br> **Sugerencia Lista Artista** |
-| <img src="https://github.com/user-attachments/assets/3ad548f4-8cfa-4a3f-a670-cae456efa4ed" alt="Lista Artista 1" width="400"/> <br> <img src="https://github.com/user-attachments/assets/35ce34a2-bb79-4369-b4ca-8b9c4e8989da" alt="Lista Artista 2" width="400"/> | <img src="https://github.com/user-attachments/assets/1b1d8580-4f11-4fa3-baae-e7b47cad5350" alt="Lista Artista 3" width="400"/> <br> <img src="https://github.com/user-attachments/assets/430d0613-ea3c-44e8-a96a-6b13f94b7997" alt="Lista Artista 4" width="400"/> |
+| **Vista Lista Artista** | **Sugerencia Lista Artista** | **Vista Lista Artista** | **Sugerencia Lista Artista** |
+| <img src="https://github.com/user-attachments/assets/3ad548f4-8cfa-4a3f-a670-cae456efa4ed" alt="Lista Artista 1" width="400"/> | <img src="https://github.com/user-attachments/assets/35ce34a2-bb79-4369-b4ca-8b9c4e8989da" alt="Lista Artista 2" width="400"/> | <img src="https://github.com/user-attachments/assets/1b1d8580-4f11-4fa3-baae-e7b47cad5350" alt="Lista Artista 3" width="400"/> | <img src="https://github.com/user-attachments/assets/430d0613-ea3c-44e8-a96a-6b13f94b7997" alt="Lista Artista 4" width="400"/> |
+
 
 | **Antes**             |                          | **Después**            |                          |
 |------------------------|--------------------------|------------------------|--------------------------|
-| **Vista Detalle Artista** <br> **Sugerencia Detalle Artista** | **Vista Detalle Artista** <br> **Sugerencia Detalle Artista** |
-| <img src="https://github.com/user-attachments/assets/5c8e323b-d07f-4f06-ada5-24a64bd1e75c" alt="Detalle Artista 1" width="200"/> <br> <img src="https://github.com/user-attachments/assets/b3b218f5-33e0-4bb6-863a-3315066d9888" alt="Detalle Artista 2" width="200"/> | <img src="https://github.com/user-attachments/assets/add895b0-a0aa-4c74-a13c-6aff598e9835" alt="Detalle Artista 3" width="200"/> <br> <img src="https://github.com/user-attachments/assets/10120d51-afe7-44f4-8a35-353846ee1838" alt="Detalle Artista 4" width="200"/> |
-
+| **Vista Detalle Artista** | **Sugerencia Detalle Artista** | **Vista Detalle Artista** | **Sugerencia Detalle Artista** |
+| <img src="https://github.com/user-attachments/assets/5c8e323b-d07f-4f06-ada5-24a64bd1e75c" alt="Detalle Artista 1" width="200"/> | <img src="https://github.com/user-attachments/assets/b3b218f5-33e0-4bb6-863a-3315066d9888" alt="Detalle Artista 2" width="200"/> | <img src="https://github.com/user-attachments/assets/add895b0-a0aa-4c74-a13c-6aff598e9835" alt="Detalle Artista 3" width="200"/> | <img src="https://github.com/user-attachments/assets/10120d51-afe7-44f4-8a35-353846ee1838" alt="Detalle Artista 4" width="200"/> |
 
 
 | **Vista Menú** | **Sugerencia Menú** |
