@@ -93,3 +93,11 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 1. **Monitoreo continuo**: Revisar la accesibilidad en cada iteración del producto.
 2. **Pruebas con usuarios reales**: Incorporar sesiones de prueba con personas con discapacidad para recibir retroalimentación valiosa.
 3. **Actualizaciones regulares**: Mantenernos alineados con las últimas pautas de accesibilidad.
+
+## Cambios principales 
+
+1. **Se Agregó padding al diseño principal.
+2. **Se Usó colores definidos en colors.xml para un mejor control del estilo.
+3. **Se Reorganizó el ProgressBar y el TextView de error dentro de un FrameLayout.
+4. **Se Mejoró la visibilidad de texto (tools:visibility) para pruebas en diseño.
+5. **Se Aseguró que el texto sea accesible y escalable (sp para tamaños).
