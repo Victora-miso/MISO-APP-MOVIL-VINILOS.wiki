@@ -62,22 +62,22 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 | **Antes**             |                          | **Después**            |                          |
 |------------------------|--------------------------|------------------------|--------------------------|
 | **Vista Detalle Artista** | **Sugerencia Detalle Artista** | **Vista Detalle Artista** | **Sugerencia Detalle Artista** |
-| <img src="https://github.com/user-attachments/assets/5c8e323b-d07f-4f06-ada5-24a64bd1e75c" alt="Detalle Artista 1" width="400"/> | <img src="https://github.com/user-attachments/assets/b3b218f5-33e0-4bb6-863a-3315066d9888" alt="Detalle Artista 2" width="400"/> | <img src="https://github.com/user-attachments/assets/add895b0-a0aa-4c74-a13c-6aff598e9835" alt="Detalle Artista 3" width="400"/> | <img src="https://github.com/user-attachments/assets/10120d51-afe7-44f4-8a35-353846ee1838" alt="Detalle Artista 4" width="400"/> |
+| <img src="https://github.com/user-attachments/assets/5c8e323b-d07f-4f06-ada5-24a64bd1e75c" alt="Detalle Artista 1" width="200"/> | <img src="https://github.com/user-attachments/assets/b3b218f5-33e0-4bb6-863a-3315066d9888" alt="Detalle Artista 2" width="200"/> | <img src="https://github.com/user-attachments/assets/add895b0-a0aa-4c74-a13c-6aff598e9835" alt="Detalle Artista 3" width="200"/> | <img src="https://github.com/user-attachments/assets/10120d51-afe7-44f4-8a35-353846ee1838" alt="Detalle Artista 4" width="200"/> |
 
 
 | **Vista Menú** | **Sugerencia Menú** |
 |------------------------|-------------------------|
-| <img src="https://github.com/user-attachments/assets/044a0305-6d76-4dbd-adc2-4b7b87acf457" alt="Lista Album 1" width="400"/> | <img src="https://github.com/user-attachments/assets/17a188b9-58fe-48bb-a328-063a2949a45a" alt="Lista Album 2" width="400"/> |
+| <img src="https://github.com/user-attachments/assets/044a0305-6d76-4dbd-adc2-4b7b87acf457" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/17a188b9-58fe-48bb-a328-063a2949a45a" alt="Lista Album 2" width="200"/> |
 
 | **Vista Lista Coleccionista** | **Sugerencia Lista Coleccionista** |
 |------------------------|-------------------------|
-| <img src="https://github.com/user-attachments/assets/ec2d8ff9-3df9-4534-82db-a2302bd6b641" alt="Lista Album 1" width="400"/> | <img src="https://github.com/user-attachments/assets/744ddfd8-8213-4a51-b7dc-92204ea4c10d" alt="Lista Album 2" width="400"/> |
+| <img src="https://github.com/user-attachments/assets/ec2d8ff9-3df9-4534-82db-a2302bd6b641" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/744ddfd8-8213-4a51-b7dc-92204ea4c10d" alt="Lista Album 2" width="200"/> |
 
 
 | **Vista Detalle Coleccionista** | **Sugerencia Detalle Coleccionista** |
 |------------------------|-------------------------|
-| <img src="https://github.com/user-attachments/assets/051bdfe9-72cb-449f-968e-0d02fdd2754e" alt="Lista Album 1" width="400"/> | <img src="https://github.com/user-attachments/assets/21b13f28-acfc-4605-8a97-f1dff3d78a9f" alt="Lista Album 2" width="400"/> |
-| <img src="https://github.com/user-attachments/assets/225e39c7-8cfc-4a38-99e5-c79be4afdb80" alt="Lista Album 1" width="400"/> | <img src="https://github.com/user-attachments/assets/89017af8-7b3c-404e-976f-54eada75ea86" alt="Lista Album 2" width="400"/> |
+| <img src="https://github.com/user-attachments/assets/051bdfe9-72cb-449f-968e-0d02fdd2754e" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/21b13f28-acfc-4605-8a97-f1dff3d78a9f" alt="Lista Album 2" width="200"/> |
+| <img src="https://github.com/user-attachments/assets/225e39c7-8cfc-4a38-99e5-c79be4afdb80" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/89017af8-7b3c-404e-976f-54eada75ea86" alt="Lista Album 2" width="200"/> |
 
 ---
 
