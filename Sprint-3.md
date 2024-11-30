@@ -1,7 +1,7 @@
 ## Arquitectura Sprint 3
 ----------------------------
 ### Modelo de Clases
-![image](https://github.com/user-attachments/assets/552ecd4f-c4d6-4915-a265-ec41385ef1c1)
+![image](https://github.com/user-attachments/assets/3592ed26-4c64-4d58-ad2b-7ec291e3e988)
 
 ### Modelo de Componentes
 ![image](https://github.com/user-attachments/assets/279df273-84ed-44fe-afbf-0aeb1991984c)
@@ -14,7 +14,7 @@
 
 ---------------------------
 ### Gráfico de velocidad
-![image](https://github.com/user-attachments/assets/7bca6f34-6249-4ff2-a0f2-1307958dc0d2)
+![image](https://github.com/user-attachments/assets/84d5b887-6498-411a-be78-6bbe7f81af0a)
 
 ---------------------------
 ### Micro optimizaciones y perfilamiento
