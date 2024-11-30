@@ -6,6 +6,8 @@
 - Julián Carvajal  
 - Juan Esteban Herrera  
 - Víctor Duarte  
+
+
 ![Image-team](https://github.com/user-attachments/assets/7777684b-d7cc-4ac2-b9a9-2ca87f28b9cc)
 
 ---
