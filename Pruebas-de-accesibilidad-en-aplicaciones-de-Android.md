@@ -74,9 +74,16 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 
 - **Menú Coleccionista**:
 
+
+
+| **Antes**             |                          | **Después**            |                          |
+|------------------------|--------------------------|------------------------|--------------------------|
+| **Vista Detalle Album** | **Sugerencia Detalle Album** | **Vista Detalle Album** | **Sugerencia Detalle Album** |
+| <img src="https://github.com/user-attachments/assets/ec2d8ff9-3df9-4534-82db-a2302bd6b641" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/744ddfd8-8213-4a51-b7dc-92204ea4c10d" alt="Lista Album 2" width="200"/> | <img src="https://github.com/user-attachments/assets/bbc1416a-8d09-4816-9509-057b7a01554f" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/b3b218f5-33e0-4bb6-863a-3315066d9888" alt="Lista Album 2" width="200"/> |
+
 | **Vista Lista Coleccionista** | **Sugerencia Lista Coleccionista** |
 |------------------------|-------------------------|
-| <img src="https://github.com/user-attachments/assets/ec2d8ff9-3df9-4534-82db-a2302bd6b641" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/744ddfd8-8213-4a51-b7dc-92204ea4c10d" alt="Lista Album 2" width="200"/> |
+| <img src="" alt="Lista Album 1" width="200"/> | <img src="" alt="Lista Album 2" width="200"/> |
 
 
 | **Vista Detalle Coleccionista** | **Sugerencia Detalle Coleccionista** |
