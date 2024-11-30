@@ -1,7 +1,7 @@
 ## Arquitectura Sprint 3
 ----------------------------
 ### Modelo de Clases
-![image](https://github.com/user-attachments/assets/3592ed26-4c64-4d58-ad2b-7ec291e3e988)
+![image](https://github.com/user-attachments/assets/d267e8b6-6d0f-4853-b37a-93089b898546)
 
 ### Modelo de Componentes
 ![image](https://github.com/user-attachments/assets/c6ebdcf4-55fc-4179-b0c1-10f8906a6574)
