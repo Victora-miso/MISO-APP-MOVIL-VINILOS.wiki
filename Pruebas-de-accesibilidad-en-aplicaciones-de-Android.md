@@ -103,7 +103,7 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 | **Antes**             |                          | **Después**            |                          |
 |------------------------|--------------------------|------------------------|--------------------------|
 | **Vista Detalle Album** | **Sugerencia Detalle Album** | **Vista Detalle Album** | **Sugerencia Detalle Album** |
-| <img src="https://github.com/user-attachments/assets/a9d27852-4261-4bee-b47d-ea749604b7a6" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/21b13f28-acfc-4605-8a97-f1dff3d78a9f" alt="Lista Album 2" width="200"/> | <img src="https://github.com/user-attachments/assets/5d9e47d7-d8f6-4a1a-8eca-5ccb20c0c87a" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/b3b218f5-33e0-4bb6-863a-3315066d9888" alt="Lista Album 2" width="200"/> |
+| <img src="https://github.com/user-attachments/assets/dd2dc4ac-3704-4048-89cd-76f9d722b0e7" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/21b13f28-acfc-4605-8a97-f1dff3d78a9f" alt="Lista Album 2" width="200"/> | <img src="https://github.com/user-attachments/assets/f9ae2220-0b33-42c9-a4b4-848aa95a3c36" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/b3b218f5-33e0-4bb6-863a-3315066d9888" alt="Lista Album 2" width="200"/> |
 
 ---
 
