@@ -29,7 +29,7 @@ Revisión final de las historias de usuario, validación de pruebas realizadas, 
 - Revisión de los resultados del Test de Accesibilidad y ajustes pendientes.  
 
 ### **2.3 Documentación:**  
-- Confirmación de la finalización del manual de usuario y la documentación técnica.  
+- Confirmación de la finalización de la documentación técnica.  
 - Verificación del registro de decisiones clave del proyecto.  
 
 ### **2.4 Planificación de la Entrega Final:**  
