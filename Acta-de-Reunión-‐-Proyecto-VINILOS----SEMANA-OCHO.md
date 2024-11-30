@@ -77,7 +77,7 @@ Lunes
 - Documentación de la estrategía de pruebas [Estrategía](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Estrat%C3%A9gia-de-pruebas)
 - Link de entrega [APK](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/APK-Descargable)
 
-**Fecha de la próxima reunión:** [25/11/2024]
+**Entrega Final:** [30/11/2024]
 
 ---
 
