@@ -4,7 +4,7 @@
 ![image](https://github.com/user-attachments/assets/3592ed26-4c64-4d58-ad2b-7ec291e3e988)
 
 ### Modelo de Componentes
-![image](https://github.com/user-attachments/assets/279df273-84ed-44fe-afbf-0aeb1991984c)
+![image](https://github.com/user-attachments/assets/c6ebdcf4-55fc-4179-b0c1-10f8906a6574)
 
 ### Modelo de Despliegue
 ![image](https://github.com/user-attachments/assets/e9150a9d-c006-4594-8e26-f643db376279)
