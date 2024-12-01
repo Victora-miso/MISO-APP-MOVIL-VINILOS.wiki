@@ -65,6 +65,7 @@ Revisión final de las historias de usuario, validación de pruebas realizadas, 
 - Implementación Micro-Optimizaciones [Micro-optimizaciones](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Micro-optimizaciones-en-Kotlin-y-linting).  
 - Reporte perfilamiento de la app [Perfilamiento](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Reporte-1-de-Perfilamiento-de-la-App)
 - Pruebas e implementación del Test de Accesibilidad [Test-Accesibilidad](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Pruebas-de-accesibilidad-en-aplicaciones-de-Android)
+- Buenas practicas [Documentación](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Descripci%C3%B3n-de-algunas-buenas-Pr%C3%A1cticas-Implementadas-en-Vinilos-App)
 
 **Entrega Final:** [30/11/2024]  
 
