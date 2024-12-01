@@ -36,3 +36,8 @@
 ### Estrategia de pruebas
 
 [Estrategia de pruebas Sprint 3](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Estrat%C3%A9gia-de-pruebas)
+
+---------------------------
+### APK aplicación
+
+[APK](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/APK-Descargable)
