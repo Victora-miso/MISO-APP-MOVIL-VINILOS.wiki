@@ -113,9 +113,13 @@ Se utilizan métodos de aserción como matches() para comprobar que una vista cu
 
 
 
-###Pruebas en Firebase
+### Pruebas en Firebase
 
 Las pruebas realizadas en Firebase para nuestra APK de la aplicación Vinilos han sido exitosas. Esto confirma que la aplicación funciona correctamente y cumple con los estándares de calidad establecidos. A continuación, compartimos una imagen que evidencia el correcto desempeño de la APK en las pruebas realizadas:
+![image](https://github.com/user-attachments/assets/b286a312-1e67-4bf1-a6b2-783b7d394d09)
+
+
+
 ### Conclusiones:
 La aplicación permitió la ejecución de los eventos sin problemas de permisos y se mantuvo estable durante la prueba sin bloqueos ni cierres inesperados. Todos los eventos se procesaron como se esperaba, lo cuál sugiere que la interfaz de usuario puede manejar interacciones aleatorios de manera efectiva.
 
