@@ -1,6 +1,6 @@
 # Reflexión sobre la Iteración 2 del Proyecto Vinilos
 
-El proyecto **Vinilos** ha sido un verdadero éxito, logrando completar todas las historias de usuario planificadas y entregando una aplicación funcional que cumple con las expectativas tanto del equipo como de los **stakeholders**:
+El proyecto **Vinilos** ha sido un verdadero éxito, logrando completar todas las historias de usuario planificadas y entregando una aplicación funcional que cumple con las expectativas tanto del equipo:
 
 - Ana María Solano
 - Julián Carvajal
