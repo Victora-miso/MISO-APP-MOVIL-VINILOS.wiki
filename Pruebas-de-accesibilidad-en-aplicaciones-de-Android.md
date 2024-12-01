@@ -40,6 +40,9 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 ## Pruebas Visuales
 
 - **Menú Lista Album**:
+Se implementaron los ajustes necesarios para cumplir con los estándares establecidos. 
+
+Como podemos observar, las sugerencias actuales derivadas del test de accesibilidad son mínimas, ya que se enfocan en aspectos básicos, como el cambio de un color cuando es casi indistinguible o ajustes menores en contraste.
 
 | **Antes**              |                        | **Después**              |                       |
 |------------------------|--------------------------|------------------------|--------------------------|
@@ -47,6 +50,9 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 | <img src="https://github.com/user-attachments/assets/dfa5e4cb-9c3c-4449-a651-5e5abc45637f" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/35ce34a2-bb79-4369-b4ca-8b9c4e8989da" alt="Lista Album 2" width="200"/> | <img src="https://github.com/user-attachments/assets/028c9ab2-89fb-4111-ab90-5a9248b792b9" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/08553b82-4005-4cd3-b478-0c09cdbd07a9" alt="Lista Album 2" width="200"/> |
 
 - **Menú Detalle Album**:
+Se implementaron los ajustes necesarios para cumplir con los estándares establecidos. 
+
+Como podemos observar, las sugerencias actuales derivadas del test de accesibilidad son mínimas, ya que se enfocan en aspectos básicos, como el cambio de un color cuando es casi indistinguible o ajustes menores en contraste.
 
 | **Antes**             |                          | **Después**            |                          |
 |------------------------|--------------------------|------------------------|--------------------------|
@@ -54,6 +60,9 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 | <img src="https://github.com/user-attachments/assets/a08678e5-1477-4be2-97bf-c887abefafc9" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/b3b218f5-33e0-4bb6-863a-3315066d9888" alt="Lista Album 2" width="200"/> | <img src="https://github.com/user-attachments/assets/bbc1416a-8d09-4816-9509-057b7a01554f" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/4f7f8c4a-f819-49bf-9477-80db04c00dea" alt="Lista Album 2" width="200"/> |
 
 - **Menú Lista Artista**:
+Se implementaron los ajustes necesarios para cumplir con los estándares establecidos. 
+
+Como podemos observar, las sugerencias actuales derivadas del test de accesibilidad son mínimas, ya que se enfocan en aspectos básicos, como el cambio de un color cuando es casi indistinguible o ajustes menores en contraste.
 
 | **Antes**             |                          | **Después**            |                          |
 |------------------------|--------------------------|------------------------|--------------------------|
@@ -61,6 +70,10 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 | <img src="https://github.com/user-attachments/assets/3ad548f4-8cfa-4a3f-a670-cae456efa4ed" alt="Lista Artista 1" width="400"/> | <img src="https://github.com/user-attachments/assets/35ce34a2-bb79-4369-b4ca-8b9c4e8989da" alt="Lista Artista 2" width="400"/> | <img src="https://github.com/user-attachments/assets/1b1d8580-4f11-4fa3-baae-e7b47cad5350" alt="Lista Artista 3" width="400"/> | <img src="https://github.com/user-attachments/assets/430d0613-ea3c-44e8-a96a-6b13f94b7997" alt="Lista Artista 4" width="400"/> |
 
 - **Menú Detalle Artista**:
+
+Se implementaron los ajustes necesarios para cumplir con los estándares establecidos. 
+
+Como podemos observar, las sugerencias actuales derivadas del test de accesibilidad son mínimas, ya que se enfocan en aspectos básicos, como el cambio de un color cuando es casi indistinguible o ajustes menores en contraste.
 
 | **Antes**             |                          | **Después**            |                          |
 |------------------------|--------------------------|------------------------|--------------------------|
@@ -76,7 +89,9 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 
 
 - **Menú Lista Coleccionista**:
+Se implementaron los ajustes necesarios para cumplir con los estándares establecidos. 
 
+Como podemos observar, las sugerencias actuales derivadas del test de accesibilidad son mínimas, ya que se enfocan en aspectos básicos, como el cambio de un color cuando es casi indistinguible o ajustes menores en contraste.
 
 
 | **Antes**             |                          | **Después**            |                          |
@@ -85,6 +100,9 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 | <img src="https://github.com/user-attachments/assets/ec2d8ff9-3df9-4534-82db-a2302bd6b641" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/744ddfd8-8213-4a51-b7dc-92204ea4c10d" alt="Lista Album 2" width="200"/> | <img src="https://github.com/user-attachments/assets/4f03d444-a076-4a87-900d-2410917d36d6" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/5cda4599-aa74-4cc9-acca-7df79c65d658" alt="Lista Album 2" width="200"/> |
 
 - **Menú Detalle Coleccionista**:
+Se implementaron los ajustes necesarios para cumplir con los estándares establecidos. 
+
+Como podemos observar, las sugerencias actuales derivadas del test de accesibilidad son mínimas, ya que se enfocan en aspectos básicos, como el cambio de un color cuando es casi indistinguible o ajustes menores en contraste.
 
 | **Antes**             |                          | **Después**            |                          |
 |------------------------|--------------------------|------------------------|--------------------------|
