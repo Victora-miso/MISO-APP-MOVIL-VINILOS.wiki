@@ -89,7 +89,7 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 | **Antes**             |                          | **Después**            |                          |
 |------------------------|--------------------------|------------------------|--------------------------|
 | **Vista Detalle Album** | **Sugerencia Detalle Album** | **Vista Detalle Album** | **Sugerencia Detalle Album** |
-| <img src="https://github.com/user-attachments/assets/051bdfe9-72cb-449f-968e-0d02fdd2754e" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/21b13f28-acfc-4605-8a97-f1dff3d78a9f" alt="Lista Album 2" width="200"/> | <img src="https://github.com/user-attachments/assets/5d9e47d7-d8f6-4a1a-8eca-5ccb20c0c87a" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/b3b218f5-33e0-4bb6-863a-3315066d9888" alt="Lista Album 2" width="200"/> |
+| <img src="https://github.com/user-attachments/assets/051bdfe9-72cb-449f-968e-0d02fdd2754e" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/21b13f28-acfc-4605-8a97-f1dff3d78a9f" alt="Lista Album 2" width="200"/> | <img src="https://github.com/user-attachments/assets/5d9e47d7-d8f6-4a1a-8eca-5ccb20c0c87a" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/e09a6a84-7e64-413e-b11e-5e10f73b949f" alt="Lista Album 2" width="200"/> |
 
 ## Menú Crear Álbum
 
