@@ -51,7 +51,7 @@ Tras implementar las soluciones, la aplicación presenta mejoras significativas:
 | **Antes**             |                          | **Después**            |                          |
 |------------------------|--------------------------|------------------------|--------------------------|
 | **Vista Detalle Album** | **Sugerencia Detalle Album** | **Vista Detalle Album** | **Sugerencia Detalle Album** |
-| <img src="https://github.com/user-attachments/assets/a08678e5-1477-4be2-97bf-c887abefafc9" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/b3b218f5-33e0-4bb6-863a-3315066d9888" alt="Lista Album 2" width="200"/> | <img src="https://github.com/user-attachments/assets/bbc1416a-8d09-4816-9509-057b7a01554f" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/b3b218f5-33e0-4bb6-863a-3315066d9888" alt="Lista Album 2" width="200"/> |
+| <img src="https://github.com/user-attachments/assets/a08678e5-1477-4be2-97bf-c887abefafc9" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/b3b218f5-33e0-4bb6-863a-3315066d9888" alt="Lista Album 2" width="200"/> | <img src="https://github.com/user-attachments/assets/bbc1416a-8d09-4816-9509-057b7a01554f" alt="Lista Album 1" width="200"/> | <img src="https://github.com/user-attachments/assets/4f7f8c4a-f819-49bf-9477-80db04c00dea" alt="Lista Album 2" width="200"/> |
 
 - **Menú Lista Artista**:
 
