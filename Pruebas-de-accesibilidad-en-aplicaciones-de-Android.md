@@ -99,7 +99,7 @@ En estas pantallas, no se presenta un análisis de "antes" y "después" en lo qu
 
 | **Vista Original del Álbum**                | **Sugerencia de Accesibilidad**              |
 |---------------------------------------------|---------------------------------------------|
-| <img src="https://github.com/user-attachments/assets/a9d27852-4261-4bee-b47d-ea749604b7a6" alt="Vista Crear Álbum 1" width="200"/> | <img src="https://github.com/user-attachments/assets/21b13f28-acfc-4605-8a97-f1dff3d78a9f" alt="Sugerencia Crear Álbum 1" width="200"/> |
+| <img src="https://github.com/user-attachments/assets/a9d27852-4261-4bee-b47d-ea749604b7a6" alt="Vista Crear Álbum 1" width="200"/> | <img src="https://github.com/user-attachments/assets/64d785c1-8daf-48bc-903f-e33fe07593d1" alt="Sugerencia Crear Álbum 1" width="200"/> |
 
 
 ---
@@ -112,7 +112,7 @@ En estas pantallas, no se presenta un análisis de "antes" y "después" en lo qu
 
 | **Vista Asociar Track Original**            | **Sugerencia de Accesibilidad**              |
 |---------------------------------------------|---------------------------------------------|
-| <img src="https://github.com/user-attachments/assets/dd2dc4ac-3704-4048-89cd-76f9d722b0e7" alt="Vista Asociar Track 1" width="200"/> | <img src="https://github.com/user-attachments/assets/21b13f28-acfc-4605-8a97-f1dff3d78a9f" alt="Sugerencia Asociar Track 1" width="200"/> |
+| <img src="https://github.com/user-attachments/assets/dd2dc4ac-3704-4048-89cd-76f9d722b0e7" alt="Vista Asociar Track 1" width="200"/> | <img src="https://github.com/user-attachments/assets/93c99d35-e679-4f6a-af05-a68273b7c2e6" alt="Sugerencia Asociar Track 1" width="200"/> |
 
 
 
