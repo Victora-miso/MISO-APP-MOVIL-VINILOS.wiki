@@ -67,6 +67,7 @@ Revisión final de las historias de usuario, validación de pruebas realizadas, 
 - Pruebas e implementación del Test de Accesibilidad [Test-Accesibilidad](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Pruebas-de-accesibilidad-en-aplicaciones-de-Android)
 - Buenas practicas [Documentación](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Descripci%C3%B3n-de-algunas-buenas-Pr%C3%A1cticas-Implementadas-en-Vinilos-App)
 - Inception [Inception](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Inception)
+- Reflexión de la estimación de la iteración 2 [Reflexion](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Iteraci%C3%B3n-2)
 
 **Entrega Final:** [30/11/2024]  
 
