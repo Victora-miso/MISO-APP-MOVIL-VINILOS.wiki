@@ -27,6 +27,11 @@
 
 [Reporte de perfilamiento](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Reporte-1-de-Perfilamiento-de-la-App)
 
+-----------------------------
+### Descripción de buenas prácticas
+
+[Buenas prácticas](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Descripci%C3%B3n-de-algunas-buenas-Pr%C3%A1cticas-Implementadas-en-Vinilos-App)
+
 ---------------------------
 ### Estrategia de pruebas
 
