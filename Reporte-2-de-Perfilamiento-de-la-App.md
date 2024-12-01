@@ -139,6 +139,11 @@ Analizando las imágenes del Memory Profiler, observamos varios puntos important
 <img width="1512" alt="Captura de pantalla 2024-11-30 a la(s) 8 41 12 p  m" src="https://github.com/user-attachments/assets/e8fd84c7-64e7-4ee0-88c4-899c9777f960">
 <img width="1512" alt="Captura de pantalla 2024-11-30 a la(s) 8 40 51 p  m" src="https://github.com/user-attachments/assets/48f94ae7-4ae4-4d7d-96eb-a3d757776acf">
 
+# Concluciones generales del proyecto
 
+La aplicación Vinilos ha demostrado una evolución positiva en su rendimiento tras implementar las optimizaciones propuestas en el primer perfilamiento. 
 
+Las mejoras en el manejo de memoria, la implementación de caching, y las optimizaciones de UI han resultado en una aplicación más eficiente, evidenciado por los tiempos de frame consistentes y la ausencia de esperas por GPU. Si bien aún hay áreas que podrían optimizarse, como las operaciones de Socket y algunos aspectos del rendering UI, la aplicación muestra un rendimiento estable y maduro. 
+
+Los patrones de uso de memoria son saludables, sin memory leaks significativos, y el manejo de recursos es apropiado para una aplicación de este tipo. Las medidas implementadas han contribuido a una experiencia de usuario más fluida y a una base técnica sólida para futuras mejoras.
 
