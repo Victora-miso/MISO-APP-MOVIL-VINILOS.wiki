@@ -15,7 +15,7 @@
 ---------------------------
 ### Reflexión de estimación Sprint 2
 
-Para el sprint 2 se realizaron 2 historias de usuario correspondientes a listar coleccionistas y detallar coleccionistas, esto debido a que en el primer sprint ya se habian completado 4 HUs. Las 2 HUs correspondientes a este sprint sumaban un total de 5 PHUs lo cual correspondio a un valor bajo y no se organizó de la mejor manera dado que para el último sprint las PHUs restantes fueron de 10. Sin embargo, las HUs se realizaron de forma correcta, al contar con solo 5 PHUs se lograron realizar de forma efectiva en las 2 semanas de trabajo e incluso con tiempo de antelación. 
+[Reflexión Sprint 2](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Iteraci%C3%B3n-2)
 
 ---------------------------
 ### Gráfico de velocidad Sprint 2
