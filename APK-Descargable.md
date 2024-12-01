@@ -1,1 +1,1 @@
-[APK-DESCARGABLE](https://drive.google.com/drive/folders/1f3zEw1e2AruGO-f1jtc-nBPX30KZRjWh?usp=sharing)
+https://drive.google.com/file/d/1Zih42rO1pye69x-qKNdogrQaS-CJSsBj/view?usp=sharing
