@@ -17,6 +17,8 @@ Alcance
 - Visualización de los detalles de un álbum.
 - Visualización de la lista de coleccionistas.
 - Visualización de los detalles de un coleccionista.
+- Visualización de la creación de un Álbum
+- Visualización de asociar un Track a un Álbum
 - Visión general del aplicativo usando Monkeys
 
 ## Presupuesto de pruebas:
@@ -42,7 +44,7 @@ Para linux:
 Nivel|Tipo|Técnica|Objetivo|Métodos
 -----|----|-------|--------|-------
 Integración|Funcionales, positivas de caja negra|Pruebas de integración automatizadas utilizando un framework como Espresso. Estas pruebas serán definidas por un humano y se centrarán en validar la comunicación y la interacción fluida entre el menú del aplicativo, los diferentes componentes del sistema, como lo son los músicos, los álbumes y los coleccionistas y la correcta interacción entre la base de datos del Heroku y el aplicativo.|Desarrollar pruebas para validar la comunicación y la interacción fluida entre el menú de la aplicación y los diferentes componentes del sistema, así como garantizar la correcta interacción entre la base de datos de Heroku y la aplicación.|testListadoArtista(), testListadoAlbum(), testListadoCollectors()
-Sistema|Funcionales positivas de caja negra|Pruebas de sistema automatizadas utilizando Espresso. Estas pruebas serán definidas por un humano generando varias entradas para interactuar con la aplicación simulando el comportamiento del usuario al ingresar al detalle de algún artista, álbum o coleccionistas. Estas pruebas se ejecutarán de forma automatizada tras cada iteración.|Desarrollar pruebas para validar la funcionalidad del sistema para ver el detalle de algún artista, álbum o coleccionistas.|testDetalleArtista(), testDetalleAlbum(), testDetalleCollector()
+Sistema|Funcionales positivas de caja negra|Pruebas de sistema automatizadas utilizando Espresso. Estas pruebas serán definidas por un humano generando varias entradas para interactuar con la aplicación simulando el comportamiento del usuario al ingresar al detalle de algún artista, álbum o coleccionistas. Estas pruebas se ejecutarán de forma automatizada tras cada iteración.|Desarrollar pruebas para validar la funcionalidad del sistema para ver el detalle de algún artista, álbum o coleccionistas.|testDetalleArtista(), testDetalleAlbum(), testDetalleCollector(), testCrearAlbum(), testTrack()
 Reconocimiento|Funcionales, positivas y negativas caja negra|Pruebas de reconocimiento utilizando Monkey|Realizar pruebas de reconocimiento utilizando Monkeys para validar el correcto funcionamiento del aplicativo usando 100 pasos aleatorios|N/A
 Accesibilidad|Funcionales, positivas caja negra|Pruebas de accesibilidad usando el Test de Accesibilidad de Google y el lector de pantalla TalkBack|Realizar pruebas de accesibilidad con el Test de Accesibilidad de Google y el lector de pantalla TalkBack para asegurar que todas las personas, independientemente de sus habilidades o discapacidades, puedan interactuar con la aplicación de manera efectiva y satisfactoria|[Ver Pruebas de accesibilidad](https://github.com/Victora-miso/MISO-APP-MOVIL-VINILOS/wiki/Pruebas-de-accesibilidad-en-aplicaciones-de-Android)
 
