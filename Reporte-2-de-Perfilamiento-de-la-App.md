@@ -72,8 +72,8 @@ Analizando las imágenes del Memory Profiler, observamos varios puntos important
 
 1. Aspectos Positivos:
 
-* Gestión de memoria generalmente es estable
-* Dealocaciones son consistentes
+* La gestión de memoria generalmente es estable
+* Las dealocaciones son consistentes
 * El rendimiento en operaciones de UI es muy buena
 
 
