@@ -110,6 +110,12 @@ Se utilizan métodos de aserción como matches() para comprobar que una vista cu
     - Conexiones móviles: 0 ms
     - Conexiones Wi-Fi: 0 ms
     - No conectado: 795 ms
+
+
+
+###Pruebas en Firebase
+
+Las pruebas realizadas en Firebase para nuestra APK de la aplicación Vinilos han sido exitosas. Esto confirma que la aplicación funciona correctamente y cumple con los estándares de calidad establecidos. A continuación, compartimos una imagen que evidencia el correcto desempeño de la APK en las pruebas realizadas:
 ### Conclusiones:
 La aplicación permitió la ejecución de los eventos sin problemas de permisos y se mantuvo estable durante la prueba sin bloqueos ni cierres inesperados. Todos los eventos se procesaron como se esperaba, lo cuál sugiere que la interfaz de usuario puede manejar interacciones aleatorios de manera efectiva.
 
